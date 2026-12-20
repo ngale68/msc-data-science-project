@@ -42,14 +42,31 @@ The four initial target concepts are:
 
 - turnover/revenue
 - profit before taxation
-- total assets
+- total assets less current liabilities
 - net assets
 
-Preliminary keyword or terminology matching is used only for discovery and feasibility assessment. A filing is not excluded solely because a simple lexical search fails to identify a metric.
+The automated audit records metric-labelled rows with numeric-looking cells in HTML tables, positioned statement layouts, and Companies House accounts-form (`af-page`/`af-cell`) layouts, including recognized label variants such as “Total net assets”. It also records narrative paragraphs where a metric term appears near a number, but these are review candidates rather than confirmed metric values. Income-statement omission detection covers wording such as “has not been delivered” as well as common filed, included, prepared, and presented variants. The audit adds rule-aware review signals for charity/SoFA cases, possible turnover/PBT non-disclosure exemptions, Section 408 group results, conditional LLP PBT evidence, charity-fund reconciliation, and net-current subtotals. These signals do not assign annotation statuses: annotators must still check the filing, confirm no relevant numeric value is disclosed elsewhere before using an exemption, and apply the annotation guide.
 
-Final metric availability will be determined during annotation.
+Operating-profit rows are not automatically treated as profit before tax. The audit separates rows immediately followed by a tax-on-profit/loss line from rows without that adjacency; even adjacent rows require checking for intervening pre-tax items in the complete statement or relevant notes. An LLP result before members' remuneration and profit shares is only a PBT candidate when the filing also supports the rule that tax on profits is the members' personal liability. Dormancy flags are limited to wording that describes the filing company, rather than any mention of a dormant parent.
+
+The audit is a screening aid, not a final eligibility or annotation decision. Row excerpts and source references should be manually checked, particularly where a number may be a note reference, a comparative value, or a conditional accounting equivalent. A filing is not excluded solely because the automated audit fails to detect a metric.
 
 A target metric will be replaced or removed if it appears in fewer than 25% of eligible development filings or produces fewer than 20 target records in the development set, as specified in the project proposal.
+
+## Automated audit
+
+Run the audit from the repository root:
+
+```bash
+./.venv/bin/python src/preprocessing/audit_discovery_corpus.py
+```
+
+By default, the script reads `data/discovery/Discovery Corpus` and writes:
+
+- `results/feasibility/discovery_corpus_audit.csv`: one row per filing, with file identity, checksum, reporting-period and statement signals, rule-aware review signals, filing-structure indicators, and per-metric row counts.
+- `results/feasibility/discovery_metric_evidence.csv`: candidate metric rows and narrative passages with excerpts and HTML references for manual review.
+
+The script does not alter source filings or determine final inclusion. Use `--input-dir`, `--audit-output`, and `--evidence-output` to change paths; existing output files are protected unless `--overwrite` is supplied.
 
 ## Corpus and split
 

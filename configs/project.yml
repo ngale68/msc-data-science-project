@@ -5,7 +5,7 @@ project:
 metrics:
   - turnover
   - profit_before_tax
-  - total_assets
+  - total_assets_less_current_liabilities
   - net_assets
 
 splits:

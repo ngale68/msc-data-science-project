@@ -1,0 +1,42 @@
+{
+ "document_id": "Prod223_4312_SC470578_20251231",
+ "table_only": [],
+ "text_only": [],
+ "narrative_context": [
+  {
+   "document_id": "Prod223_4312_SC470578_20251231",
+   "metric_normalized": "total_assets_less_current_liabilities",
+   "raw_label": "Total assets less current liabilities",
+   "period_raw": "",
+   "period_start": "",
+   "period_end": "",
+   "period_year": "",
+   "period_type": "instant",
+   "unit_raw": "",
+   "unit_normalized": "",
+   "unit_scale": null,
+   "unit_convention": false,
+   "source_type": "narrative",
+   "source_reference": "narrative_element[747]",
+   "evidence_quote": "Total assets less current liabilities"
+  },
+  {
+   "document_id": "Prod223_4312_SC470578_20251231",
+   "metric_normalized": "net_assets",
+   "raw_label": "net assets",
+   "period_raw": "",
+   "period_start": "",
+   "period_end": "",
+   "period_year": "",
+   "period_type": "instant",
+   "unit_raw": "",
+   "unit_normalized": "",
+   "unit_scale": null,
+   "unit_convention": false,
+   "source_type": "narrative",
+   "source_reference": "narrative_element[2056]",
+   "evidence_quote": "Analysis of net assets between funds"
+  }
+ ],
+ "fusion": []
+}

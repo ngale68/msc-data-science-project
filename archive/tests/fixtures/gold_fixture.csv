@@ -1,0 +1,11 @@
+﻿sample_number,document_id,company_number,company_name,split,source_filename,metric_normalized,annotation_status,raw_label,raw_value,normalized_value,unit_raw,unit_normalized,period_raw,period_type,period_start,period_end,source_type,source_section,source_reference,evidence_quote,additional_evidence_references,ixbrl_concept_validation_only,annotator,second_pass_checked,adjudication_notes
+1,DEV_A,,,development,,turnover,present,Turnover,"6,982,345",6982345,£,GBP,,,,31/12/2025,,,,,,,,,
+1,DEV_A,,,development,,turnover,present,Turnover,"6,100,000",6100000,£,GBP,,,,31/12/2024,,,,,,,,,
+1,DEV_A,,,development,,profit_before_tax,present,Profit before taxation,"(250,000)",-250000,£,GBP,,,,31/12/2025,,,,,,,,,
+1,DEV_A,,,development,,total_assets_less_current_liabilities,present,Total assets less current liabilities,"3,000,000",3000000,£,GBP,,,,31/12/2025,,,,,,,,,
+1,DEV_A,,,development,,net_assets,present,Net assets,"2,500,000",2500000,£,GBP,,,,31/12/2025,,,,,,,,,
+2,DEV_B,,,development,,turnover,not_disclosed_exempt,,,,,,,,,,,,,,,,,,
+2,DEV_B,,,development,,profit_before_tax,not_disclosed_exempt,,,,,,,,,,,,,,,,,,
+2,DEV_B,,,development,,total_assets_less_current_liabilities,present,Total assets less current liabilities,"45,000",45000,£,GBP,,,,31/03/2026,,,,,,,,,
+2,DEV_B,,,development,,net_assets,not_found,,,,,,,,,,,,,,,,,,
+3,TEST_C,,,test,,turnover,present,Turnover,"1,000",1000,£,GBP,,,,31/12/2025,,,,,,,,,

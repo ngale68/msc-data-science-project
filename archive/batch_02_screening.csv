@@ -1,0 +1,21 @@
+filename,company_number,reporting_period_identifiable,sufficient_financial_content,eligible,exclusion_reason,notes
+Prod223_4305_06824657_20260331.html,06824657,y,y,y,,"Period identifiable; substantive balance sheet reports total assets less current liabilities and shareholders’ funds. Retain despite no visible numeric turnover/PBT row, as absent-metric cases are within scope."
+Prod223_4305_02591013_20260228.html,02591013,y,n,n,Minimal nominal-balance accounts,Balance sheet reports only £2 of assets/net assets and no meaningful operating financial detail.
+Prod223_4305_11760257_20260131.html,11760257,y,y,y,,"Period identifiable; balance sheet contains material current assets, current liabilities, long-term creditors and net liabilities."
+Prod223_4305_11098648_20251231.html,11098648,y,y,y,,"Period identifiable; balance sheet contains material assets, current creditors, total assets less current liabilities and total net assets."
+Prod223_4305_10518654_20260430.html,10518654,y,y,y,,"Full Group and company statements, including profit and loss and balance sheets; period identifiable."
+Prod223_4305_07850712_20251130.html,07850712,y,n,n,Dormant company accounts,Filing identifies dormant-company accounts; no operating financial statements or meaningful target-metric coverage.
+Prod223_4305_06454011_20251231.html,06454011,y,y,y,,"Period identifiable; structured balance sheet reports assets, creditors, total assets less current liabilities and reserves."
+Prod223_4305_16158262_20260131.html,16158262,y,y,y,,"Period identifiable; balance sheet reports current assets, creditors and net assets. Retain as a small-company filing with a restricted set of available metrics."
+Prod223_4305_05658612_20251231.html,05658612,y,y,y,,"Period identifiable; structured balance sheet reports current liabilities, total assets less current liabilities and capital/reserves."
+Prod223_4305_NI725202_20260131.html,NI725202,y,n,n,Minimal nominal-balance accounts,Balance sheet reports only £1 of net assets; profit and loss account is not delivered and the filing has insufficient financial content.
+Prod223_4305_14677814_20260228.html,14677814,y,y,y,,"Period identifiable; balance sheet reports material current assets, liabilities, total assets less current liabilities and net liabilities."
+Prod223_4305_03055486_20260331.html,03055486,y,y,y,,Period identifiable; financial statements and notes include turnover-related disclosures and a substantive balance sheet.
+Prod223_4305_02906089_20260331.html,02906089,y,n,n,Dormant company accounts,Filing identifies Dormant Company Accounts; no operating financial information for the target extraction task.
+Prod223_4305_06009155_20260630.html,06009155,y,y,y,,"Period identifiable; balance sheet includes material current assets, creditors and equity totals; P&L is not delivered to Companies House."
+Prod223_4305_10400437_20250930.html,10400437,y,y,y,,"Period identifiable; balance sheet contains fixed assets, creditors and negative net assets."
+Prod223_4305_10694301_20260331.html,10694301,y,y,y,,Full accounts with turnover disclosures and substantive balance-sheet values; period identifiable.
+Prod223_4305_16073349_20251130.html,16073349,y,y,y,,"Period identifiable; balance sheet contains fixed assets, current assets, creditors and total net assets."
+Prod223_4305_SC372132_20260331.html,SC372132,y,n,n,Minimal nominal-balance accounts,"P&L is explicitly omitted and the balance sheet reports only £100 cash/net assets, leaving insufficient financial variation for meaningful extraction."
+Prod223_4305_02717962_20260531.html,02717962,y,y,y,,Full financial statements and substantive values for target metrics; period identifiable.
+Prod223_4305_16357925_20260430.html,16357925,y,y,y,,"Period identifiable; balance sheet reports fixed/current assets, creditors and equity; P&L availability should be checked during detailed annotation."
