@@ -1,0 +1,116 @@
+{
+  "split": "development",
+  "documents": 40,
+  "bootstrap_reps": 2000,
+  "seed": 20260921,
+  "systems": {
+    "table": {
+      "gold_records": 222,
+      "predicted_records": 187,
+      "incomplete_candidates": 22,
+      "tp": 177,
+      "fp": 10,
+      "fn": 45,
+      "precision": 0.946524064171123,
+      "recall": 0.7972972972972973,
+      "micro_f1": 0.8655256723716381,
+      "macro_f1": 0.8627491051208471,
+      "fn_causes": {
+        "candidate_wrong_value_and_period": 23,
+        "no_candidate_for_metric": 10,
+        "value_found_period_missing": 6,
+        "period_found_wrong_value": 6
+      },
+      "fp_causes": {
+        "wrong_value_for_gold_period": 8,
+        "period_not_in_gold": 2
+      },
+      "micro_f1_ci95": [
+        0.7922437673130194,
+        0.929705215419501
+      ]
+    },
+    "text": {
+      "gold_records": 222,
+      "predicted_records": 40,
+      "incomplete_candidates": 0,
+      "tp": 33,
+      "fp": 7,
+      "fn": 189,
+      "precision": 0.825,
+      "recall": 0.14864864864864866,
+      "micro_f1": 0.25190839694656486,
+      "macro_f1": 0.2709257166043532,
+      "fn_causes": {
+        "no_candidate_for_metric": 162,
+        "candidate_wrong_value_and_period": 22,
+        "period_found_wrong_value": 5
+      },
+      "fp_causes": {
+        "wrong_value_for_gold_period": 5,
+        "period_not_in_gold": 1,
+        "fp_on_non_present_status": 1
+      },
+      "micro_f1_ci95": [
+        0.168,
+        0.339622641509434
+      ]
+    },
+    "fusion": {
+      "gold_records": 222,
+      "predicted_records": 192,
+      "incomplete_candidates": 19,
+      "tp": 180,
+      "fp": 12,
+      "fn": 42,
+      "precision": 0.9375,
+      "recall": 0.8108108108108109,
+      "micro_f1": 0.8695652173913043,
+      "macro_f1": 0.8646341682952084,
+      "fn_causes": {
+        "candidate_wrong_value_and_period": 21,
+        "no_candidate_for_metric": 10,
+        "period_found_wrong_value": 6,
+        "value_found_period_missing": 5
+      },
+      "fp_causes": {
+        "wrong_value_for_gold_period": 8,
+        "period_not_in_gold": 3,
+        "fp_on_non_present_status": 1
+      },
+      "micro_f1_ci95": [
+        0.8009478672985781,
+        0.9301204819277109
+      ]
+    }
+  },
+  "paired_differences": {
+    "fusion_minus_table": {
+      "observed": 0.004039545019666191,
+      "ci95": [
+        -0.008090075062552216,
+        0.019477872878992497
+      ]
+    },
+    "fusion_minus_text": {
+      "observed": 0.6176568204447395,
+      "ci95": [
+        0.5052795031055901,
+        0.721916971916972
+      ]
+    },
+    "table_minus_text": {
+      "observed": 0.6136172754250733,
+      "ci95": [
+        0.49361590101355796,
+        0.7221379340240148
+      ]
+    }
+  },
+  "gold_status_counts": {
+    "present": 114,
+    "not_applicable_charity": 6,
+    "not_disclosed_exempt": 36,
+    "not_found": 4
+  }
+}

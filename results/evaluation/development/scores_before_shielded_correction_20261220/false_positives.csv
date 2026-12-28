@@ -1,0 +1,21 @@
+system,doc_id,metric,period_end,value,unit,raw_label,raw_value,source_ref,cause
+table,Prod223_4318_16235251_20251231,profit_before_tax,2025-12-31,2301173.0,GBP,Profit before tax,"2,301,173",table:line2433:6,wrong_value_for_gold_period
+table,Prod223_4318_16235251_20251231,profit_before_tax,2024-12-31,5284659.0,GBP,Profit before tax,"5,284,659",table:line2434:6,wrong_value_for_gold_period
+table,Prod223_4318_16235251_20251231,turnover,2025-12-31,30380859.0,GBP,Turnover,"30,380,859",table:line3437:5,wrong_value_for_gold_period
+table,Prod223_4318_16235251_20251231,turnover,2024-12-31,25941710.0,GBP,Turnover,"25,941,710",table:line3449:5,wrong_value_for_gold_period
+table,Prod223_4318_16293352_20251231,turnover,2025-03-04,7778127.0,GBP,TURNOVER,"7,778,127",table:line1628:5,period_not_in_gold
+table,Prod223_4318_16293352_20251231,net_assets,2025-03-04,3834941.0,GBP,Net assets / (liabilities),"3,834,941",table:line9511:5,period_not_in_gold
+text,Prod223_4315_04658838_20251228,turnover,2024-12-28,7158000.0,GBP,Turnover,£7.158 m,narrative:line2255,period_not_in_gold
+text,Prod223_4317_00591930_20251231,turnover,2025-12-31,10000000.0,GBP,Turnover,£10 m,narrative:line1,wrong_value_for_gold_period
+text,Prod223_4318_16261928_20251231,turnover,2026-12-31,3750000.0,USD,revenue,"$3,750,000",narrative:line11687,fp_on_non_present_status:not_found
+text,Prod223_4321_00335313_20251231,net_assets,2025-12-31,7.0,GBP,net assets,£7,narrative:line1,wrong_value_for_gold_period
+text,Prod223_4321_00504587_20260405,profit_before_tax,2026-04-05,2297776.0,GBP,Profit before taxation,"£2,297,776",narrative:line6985,wrong_value_for_gold_period
+text,Prod223_4321_00568996_20260405,profit_before_tax,2026-04-05,23162095.0,GBP,Profit before taxation,"£23,162,095",narrative:line7174,wrong_value_for_gold_period
+fusion,Prod223_4315_04658838_20251228,turnover,2024-12-28,7158000.0,GBP,Turnover,£7.158 m,narrative:line2255,period_not_in_gold
+fusion,Prod223_4318_16235251_20251231,profit_before_tax,2025-12-31,2301173.0,GBP,Profit before tax,"2,301,173",table:line2433:6,wrong_value_for_gold_period
+fusion,Prod223_4318_16235251_20251231,profit_before_tax,2024-12-31,5284659.0,GBP,Profit before tax,"5,284,659",table:line2434:6,wrong_value_for_gold_period
+fusion,Prod223_4318_16235251_20251231,turnover,2025-12-31,30380859.0,GBP,Turnover,"30,380,859",table:line3437:5,wrong_value_for_gold_period
+fusion,Prod223_4318_16235251_20251231,turnover,2024-12-31,25941710.0,GBP,Turnover,"25,941,710",table:line3449:5,wrong_value_for_gold_period
+fusion,Prod223_4318_16261928_20251231,turnover,2026-12-31,3750000.0,USD,revenue,"$3,750,000",narrative:line11687,fp_on_non_present_status:not_found
+fusion,Prod223_4318_16293352_20251231,turnover,2025-03-04,7778127.0,GBP,TURNOVER,"7,778,127",table:line1628:5,period_not_in_gold
+fusion,Prod223_4318_16293352_20251231,net_assets,2025-03-04,3834941.0,GBP,Net assets / (liabilities),"3,834,941",table:line9511:5,period_not_in_gold

@@ -1,0 +1,18 @@
+{
+  "split": "test",
+  "documents": 60,
+  "extraction_failures": [],
+  "candidate_counts": {
+    "table": {
+      "complete": 255,
+      "missing_period_end": 16
+    },
+    "text": {
+      "complete": 30
+    },
+    "fusion": {
+      "complete": 262,
+      "missing_period_end": 16
+    }
+  }
+}

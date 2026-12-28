@@ -1,0 +1,57 @@
+{
+ "document_id": "Prod223_4312_SC470578_20251231",
+ "filing_period_end": "2025-12-31",
+ "table_only": [
+  {
+   "document_id": "Prod223_4312_SC470578_20251231",
+   "metric_normalized": "total_assets_less_current_liabilities",
+   "raw_label": "Total assets less current liabilities",
+   "raw_value": "3,685,245",
+   "numeric_value": "3685245",
+   "normalized_value": "3685245",
+   "unit_raw": "£ ",
+   "unit_normalized": "GBP",
+   "scale_known": true,
+   "unit_conflict": false,
+   "period_raw": "31 DECEMBER 2025",
+   "period_start": "",
+   "period_end": "2025-12-31",
+   "period_year": "2025",
+   "period_type": "instant",
+   "source_type": "table",
+   "source_reference": "positioned:line1:110468",
+   "evidence_quote": "Total assets less current liabilities | 3,685,245 | 3,901,576",
+   "header_evidence": "AS AT 31 DECEMBER 2025 £ £",
+   "period_rule": "header_date",
+   "flags": []
+  }
+ ],
+ "text_only": [],
+ "narrative_context": [],
+ "fusion": [
+  {
+   "document_id": "Prod223_4312_SC470578_20251231",
+   "metric_normalized": "total_assets_less_current_liabilities",
+   "raw_label": "Total assets less current liabilities",
+   "raw_value": "3,685,245",
+   "numeric_value": "3685245",
+   "normalized_value": "3685245",
+   "unit_raw": "£ ",
+   "unit_normalized": "GBP",
+   "scale_known": true,
+   "unit_conflict": false,
+   "period_raw": "31 DECEMBER 2025",
+   "period_start": "",
+   "period_end": "2025-12-31",
+   "period_year": "2025",
+   "period_type": "instant",
+   "source_type": "table",
+   "source_reference": "positioned:line1:110468",
+   "evidence_quote": "Total assets less current liabilities | 3,685,245 | 3,901,576",
+   "header_evidence": "AS AT 31 DECEMBER 2025 £ £",
+   "period_rule": "header_date",
+   "flags": [],
+   "fusion_status": "single_source"
+  }
+ ]
+}

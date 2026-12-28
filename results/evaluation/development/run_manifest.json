@@ -1,0 +1,20 @@
+{
+  "split": "development",
+  "documents": 40,
+  "extraction_failures": [],
+  "candidate_counts": {
+    "table": {
+      "complete": 187,
+      "missing_unit+scale+value": 6,
+      "missing_period_end": 16
+    },
+    "text": {
+      "complete": 40
+    },
+    "fusion": {
+      "complete": 192,
+      "missing_unit+scale+value": 5,
+      "missing_period_end": 14
+    }
+  }
+}

@@ -1,0 +1,5 @@
+d843024dc79d9c0ad71882d246c7d1ae9923d0a6f03f81e5575fed7a61126127  src/extract_financial_metrics_v1.py
+3e6ae2c95d0050bfe602e5b6fc1673f9f6d52c1188a48b641de7e8255b26367e  src/extract_financial_metrics.py
+fb5ca32e41fef3a14f8f87b074e1a3def651a2fb7c4038370b3e5ac17294cbee  src/evaluation/score.py
+5ff4e503bf968762dcd422e5bf60e3bd5aedf0c8350f5aaad0354cc05a3a4e31  src/evaluation/run_systems.py
+Sat Dec 19 22:46:55 UTC 2026

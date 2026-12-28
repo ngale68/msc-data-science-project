@@ -1,0 +1,268 @@
+system,doc_id,metric,period_end,value,raw_label,raw_value,cause
+table,Prod223_4312_SC470578_20251231,total_assets_less_current_liabilities,2024-12-31,3901576.0,Total assets less current liabilities,"3,901,576",candidate_wrong_value_and_period
+table,Prod223_4312_SC470578_20251231,net_assets,2025-12-31,3685245.0,Total charity funds,"3,685,245",no_candidate_for_metric
+table,Prod223_4312_SC470578_20251231,net_assets,2024-12-31,3901576.0,Total charity funds,"3,901,576",no_candidate_for_metric
+table,Prod223_4312_SO304828_20251231,turnover,2025-12-31,0.0,Turnover,0,candidate_wrong_value_and_period
+table,Prod223_4312_SO304828_20251231,profit_before_tax,2025-12-31,-38348.0,Loss for the year before members' remuneration and profit shares,"-38,348",no_candidate_for_metric
+table,Prod223_4312_SO304828_20251231,profit_before_tax,2024-12-31,-20970.0,Loss for the year before members' remuneration and profit shares,"-20,970",no_candidate_for_metric
+table,Prod223_4312_SO304828_20251231,net_assets,2025-12-31,523140.0,Net assets attributable to members,"€ 523,140",no_candidate_for_metric
+table,Prod223_4312_SO304828_20251231,net_assets,2024-12-31,561488.0,Net assets attributable to members,"€ 561,488",no_candidate_for_metric
+table,Prod223_4313_00689200_20260228,total_assets_less_current_liabilities,2025-02-28,2085212.0,Total assets less current liabilities,"2,085,212",candidate_wrong_value_and_period
+table,Prod223_4313_00689200_20260228,net_assets,2025-02-28,1826670.0,Net assets,"1,826,670",candidate_wrong_value_and_period
+table,Prod223_4313_00709252_20260331,total_assets_less_current_liabilities,2025-03-31,2212454.0,Total assets less current liabilities,"2,212,454",candidate_wrong_value_and_period
+table,Prod223_4313_00709252_20260331,net_assets,2025-03-31,1967624.0,Net assets,"1,967,624",candidate_wrong_value_and_period
+table,Prod223_4314_00638329_20250930,total_assets_less_current_liabilities,2024-09-30,174309.0,Total assets less current liabilities,"174,309",candidate_wrong_value_and_period
+table,Prod223_4314_00638329_20250930,net_assets,2024-09-30,39644.0,Total equity,"39,644",candidate_wrong_value_and_period
+table,Prod223_4315_00163590_20260331,total_assets_less_current_liabilities,2025-03-31,1652674.0,Total assets less current liabilities,"1,652,674",candidate_wrong_value_and_period
+table,Prod223_4315_00163590_20260331,net_assets,2025-03-31,1474262.0,Net assets,"1,474,262",candidate_wrong_value_and_period
+table,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2025-12-31,18065.0,Total assets less current liabilities,"18,065",value_found_period_missing
+table,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2024-12-31,58226.0,Total assets less current liabilities,"58,226",value_found_period_missing
+table,Prod223_4315_13094700_20251231,net_assets,2025-12-31,18065.0,NET ASSETS/(LIABILITIES),"18,065",value_found_period_missing
+table,Prod223_4315_13094700_20251231,net_assets,2024-12-31,48410.0,NET ASSETS/(LIABILITIES),"48,410",value_found_period_missing
+table,Prod223_4317_00591930_20251231,turnover,2024-12-31,10019048.0,Turnover,"10,019,048",candidate_wrong_value_and_period
+table,Prod223_4317_00591930_20251231,profit_before_tax,2025-12-31,-2000952.0,(Loss)/profit before taxation,"-2,000,952",no_candidate_for_metric
+table,Prod223_4317_00591930_20251231,profit_before_tax,2024-12-31,145655.0,(Loss)/profit before taxation,"145,655",no_candidate_for_metric
+table,Prod223_4317_00591930_20251231,total_assets_less_current_liabilities,2024-12-31,5700925.0,Total assets less current liabilities,"5,700,925",candidate_wrong_value_and_period
+table,Prod223_4317_00591930_20251231,net_assets,2024-12-31,5383597.0,Net assets,"5,383,597",candidate_wrong_value_and_period
+table,Prod223_4318_00869794_20251231,net_assets,2025-12-31,-71243.0,SHAREHOLDERS' FUNDS,"-71,243",no_candidate_for_metric
+table,Prod223_4318_00869794_20251231,net_assets,2024-12-31,-63529.0,SHAREHOLDERS' FUNDS,"-63,529",no_candidate_for_metric
+table,Prod223_4318_16235251_20251231,turnover,2025-12-31,30445159.0,Turnover,"30,445,159",period_found_wrong_value
+table,Prod223_4318_16235251_20251231,turnover,2024-12-31,26137811.0,Turnover,"26,137,811",period_found_wrong_value
+table,Prod223_4318_16235251_20251231,profit_before_tax,2025-12-31,20488.0,Profit before taxation,"20,488",value_found_period_missing
+table,Prod223_4318_16235251_20251231,profit_before_tax,2024-12-31,5538479.0,Profit before taxation,"5,538,479",value_found_period_missing
+table,Prod223_4319_00602441_20251231,total_assets_less_current_liabilities,2024-12-31,627948.0,Total assets less current liabilities,"627,948",candidate_wrong_value_and_period
+table,Prod223_4319_00602441_20251231,net_assets,2024-12-31,469056.0,Net assets,"469,056",candidate_wrong_value_and_period
+table,Prod223_4319_02869245_20260131,total_assets_less_current_liabilities,2025-01-31,15189968.0,Total assets less current liabilities,"15,189,968",candidate_wrong_value_and_period
+table,Prod223_4319_02869245_20260131,profit_before_tax,2025-01-31,703493.0,Profit before taxation,"703,493",candidate_wrong_value_and_period
+table,Prod223_4319_02869245_20260131,net_assets,2025-01-31,14640541.0,Net assets,"14,640,541",candidate_wrong_value_and_period
+table,Prod223_4319_02869245_20260131,turnover,2025-01-31,26493059.0,Turnover,"26,493,059",candidate_wrong_value_and_period
+table,Prod223_4321_00335313_20251231,turnover,2024-12-31,10435617.0,Turnover,"10,435,617",candidate_wrong_value_and_period
+table,Prod223_4321_00335313_20251231,profit_before_tax,2024-12-31,1422710.0,Profit before taxation,"1,422,710",candidate_wrong_value_and_period
+table,Prod223_4321_00335313_20251231,total_assets_less_current_liabilities,2024-12-31,7461927.0,Total assets less current liabilities,"7,461,927",candidate_wrong_value_and_period
+table,Prod223_4321_00335313_20251231,net_assets,2024-12-31,7373541.0,Net assets,"7,373,541",candidate_wrong_value_and_period
+text,Prod223_4312_SC293941_20260131,turnover,2025-01-31,8826062.0,TURNOVER,"8,826,062",candidate_wrong_value_and_period
+text,Prod223_4312_SC293941_20260131,profit_before_tax,2025-01-31,652504.0,PROFIT BEFORE TAXATION,"652,504",candidate_wrong_value_and_period
+text,Prod223_4312_SC293941_20260131,total_assets_less_current_liabilities,2026-01-31,3134907.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"3,134,907",no_candidate_for_metric
+text,Prod223_4312_SC293941_20260131,total_assets_less_current_liabilities,2025-01-31,3232930.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"3,232,930",no_candidate_for_metric
+text,Prod223_4312_SC293941_20260131,net_assets,2026-01-31,2872776.0,NET ASSETS,"2,872,776",no_candidate_for_metric
+text,Prod223_4312_SC293941_20260131,net_assets,2025-01-31,3027150.0,NET ASSETS,"3,027,150",no_candidate_for_metric
+text,Prod223_4312_SC470578_20251231,total_assets_less_current_liabilities,2025-12-31,3685245.0,Total assets less current liabilities,"3,685,245",no_candidate_for_metric
+text,Prod223_4312_SC470578_20251231,total_assets_less_current_liabilities,2024-12-31,3901576.0,Total assets less current liabilities,"3,901,576",no_candidate_for_metric
+text,Prod223_4312_SC470578_20251231,net_assets,2025-12-31,3685245.0,Total charity funds,"3,685,245",no_candidate_for_metric
+text,Prod223_4312_SC470578_20251231,net_assets,2024-12-31,3901576.0,Total charity funds,"3,901,576",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,turnover,2025-12-31,0.0,Turnover,0,no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,turnover,2024-12-31,7000.0,Turnover,"7,000",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,profit_before_tax,2025-12-31,-38348.0,Loss for the year before members' remuneration and profit shares,"-38,348",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,profit_before_tax,2024-12-31,-20970.0,Loss for the year before members' remuneration and profit shares,"-20,970",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,total_assets_less_current_liabilities,2025-12-31,523140.0,Total assets less current liabilities,"523,140",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,total_assets_less_current_liabilities,2024-12-31,561488.0,Total assets less current liabilities,"561,488",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,net_assets,2025-12-31,523140.0,Net assets attributable to members,"€ 523,140",no_candidate_for_metric
+text,Prod223_4312_SO304828_20251231,net_assets,2024-12-31,561488.0,Net assets attributable to members,"€ 561,488",no_candidate_for_metric
+text,Prod223_4313_00624771_20251231,total_assets_less_current_liabilities,2025-12-31,846233.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"846,233",no_candidate_for_metric
+text,Prod223_4313_00624771_20251231,total_assets_less_current_liabilities,2024-12-31,791838.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"791,838",no_candidate_for_metric
+text,Prod223_4313_00624771_20251231,net_assets,2025-12-31,377014.0,NET ASSETS,"377,014",no_candidate_for_metric
+text,Prod223_4313_00624771_20251231,net_assets,2024-12-31,376543.0,NET ASSETS,"376,543",no_candidate_for_metric
+text,Prod223_4313_00689200_20260228,total_assets_less_current_liabilities,2026-02-28,2216558.0,Total assets less current liabilities,"2,216,558",no_candidate_for_metric
+text,Prod223_4313_00689200_20260228,total_assets_less_current_liabilities,2025-02-28,2085212.0,Total assets less current liabilities,"2,085,212",no_candidate_for_metric
+text,Prod223_4313_00689200_20260228,net_assets,2026-02-28,1892641.0,Net assets,"1,892,641",no_candidate_for_metric
+text,Prod223_4313_00689200_20260228,net_assets,2025-02-28,1826670.0,Net assets,"1,826,670",no_candidate_for_metric
+text,Prod223_4313_00709252_20260331,total_assets_less_current_liabilities,2026-03-31,2344272.0,Total assets less current liabilities,"2,344,272",no_candidate_for_metric
+text,Prod223_4313_00709252_20260331,total_assets_less_current_liabilities,2025-03-31,2212454.0,Total assets less current liabilities,"2,212,454",no_candidate_for_metric
+text,Prod223_4313_00709252_20260331,net_assets,2026-03-31,2199473.0,Net assets,"2,199,473",no_candidate_for_metric
+text,Prod223_4313_00709252_20260331,net_assets,2025-03-31,1967624.0,Net assets,"1,967,624",no_candidate_for_metric
+text,Prod223_4314_00600317_20251231,total_assets_less_current_liabilities,2025-12-31,6955611.0,Total assets less current liabilities,"6,955,611",no_candidate_for_metric
+text,Prod223_4314_00600317_20251231,total_assets_less_current_liabilities,2024-12-31,6656597.0,Total assets less current liabilities,"6,656,597",no_candidate_for_metric
+text,Prod223_4314_00600317_20251231,net_assets,2024-12-31,4306561.0,Net assets,"4,306,561",candidate_wrong_value_and_period
+text,Prod223_4314_00638329_20250930,total_assets_less_current_liabilities,2025-09-30,-5992.0,Total assets less current liabilities,"-5,992",no_candidate_for_metric
+text,Prod223_4314_00638329_20250930,total_assets_less_current_liabilities,2024-09-30,174309.0,Total assets less current liabilities,"174,309",no_candidate_for_metric
+text,Prod223_4314_00638329_20250930,net_assets,2025-09-30,-134742.0,Total equity,"-134,742",no_candidate_for_metric
+text,Prod223_4314_00638329_20250930,net_assets,2024-09-30,39644.0,Total equity,"39,644",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,turnover,2025-12-31,9738227.0,Turnover,"9,738,227",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,turnover,2024-12-31,9496913.0,Turnover,"9,496,913",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,profit_before_tax,2025-12-31,40593.0,Profit/(loss) before tax,"40,593",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,profit_before_tax,2024-12-31,-237306.0,Profit/(loss) before tax,"-237,306",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,total_assets_less_current_liabilities,2025-12-31,6620581.0,Total assets less current liabilities,"6,620,581",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,total_assets_less_current_liabilities,2024-12-31,6794466.0,Total assets less current liabilities,"6,794,466",no_candidate_for_metric
+text,Prod223_4314_00641227_20251231,net_assets,2024-12-31,5548809.0,Net assets,"5,548,809",candidate_wrong_value_and_period
+text,Prod223_4315_00163590_20260331,total_assets_less_current_liabilities,2026-03-31,1846344.0,Total assets less current liabilities,"1,846,344",no_candidate_for_metric
+text,Prod223_4315_00163590_20260331,total_assets_less_current_liabilities,2025-03-31,1652674.0,Total assets less current liabilities,"1,652,674",no_candidate_for_metric
+text,Prod223_4315_00163590_20260331,net_assets,2026-03-31,1508334.0,Net assets,"1,508,334",no_candidate_for_metric
+text,Prod223_4315_00163590_20260331,net_assets,2025-03-31,1474262.0,Net assets,"1,474,262",no_candidate_for_metric
+text,Prod223_4315_00172097_20250930,total_assets_less_current_liabilities,2025-09-30,615407.0,Total assets less current liabilities,"615,407",no_candidate_for_metric
+text,Prod223_4315_00172097_20250930,total_assets_less_current_liabilities,2024-09-30,686378.0,Total assets less current liabilities,"686,378",no_candidate_for_metric
+text,Prod223_4315_00172097_20250930,net_assets,2025-09-30,615407.0,Net assets,"615,407",no_candidate_for_metric
+text,Prod223_4315_00172097_20250930,net_assets,2024-09-30,686378.0,Net assets,"686,378",no_candidate_for_metric
+text,Prod223_4315_00277342_20251231,total_assets_less_current_liabilities,2025-12-31,10984525.0,Total assets less current liabilities,"10,984,525",no_candidate_for_metric
+text,Prod223_4315_00277342_20251231,total_assets_less_current_liabilities,2024-12-31,9896343.0,Total assets less current liabilities,"9,896,343",no_candidate_for_metric
+text,Prod223_4315_00277342_20251231,net_assets,2025-12-31,9551110.0,Net assets,"9,551,110",no_candidate_for_metric
+text,Prod223_4315_00277342_20251231,net_assets,2024-12-31,9154790.0,Net assets,"9,154,790",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,turnover,2024-12-29,7157599.0,Turnover,"7,157,599",candidate_wrong_value_and_period
+text,Prod223_4315_04658838_20251228,profit_before_tax,2025-12-28,-459732.0,Loss before tax,"-459,732",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,profit_before_tax,2024-12-29,-516165.0,Loss before tax,"-516,165",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,total_assets_less_current_liabilities,2025-12-28,9829745.0,Total assets less current liabilities,"9,829,745",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,total_assets_less_current_liabilities,2024-12-29,10239978.0,Total assets less current liabilities,"10,239,978",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,net_assets,2025-12-28,9829745.0,Net assets,"9,829,745",no_candidate_for_metric
+text,Prod223_4315_04658838_20251228,net_assets,2024-12-29,10222269.0,Net assets,"10,222,269",no_candidate_for_metric
+text,Prod223_4315_04669323_20260228,total_assets_less_current_liabilities,2026-02-28,29582.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"29,582",no_candidate_for_metric
+text,Prod223_4315_04669323_20260228,total_assets_less_current_liabilities,2025-02-28,63384.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"63,384",no_candidate_for_metric
+text,Prod223_4315_04669323_20260228,net_assets,2026-02-28,17316.0,NET ASSETS,"17,316",no_candidate_for_metric
+text,Prod223_4315_04669323_20260228,net_assets,2025-02-28,26482.0,NET ASSETS,"26,482",no_candidate_for_metric
+text,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2025-12-31,18065.0,Total assets less current liabilities,"18,065",no_candidate_for_metric
+text,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2024-12-31,58226.0,Total assets less current liabilities,"58,226",no_candidate_for_metric
+text,Prod223_4315_13094700_20251231,net_assets,2024-12-31,48410.0,NET ASSETS/(LIABILITIES),"48,410",candidate_wrong_value_and_period
+text,Prod223_4315_13199823_20251231,turnover,2025-12-31,37181220.0,Turnover,"37,181,220",no_candidate_for_metric
+text,Prod223_4315_13199823_20251231,turnover,2024-12-31,27554473.0,Turnover,"27,554,473",no_candidate_for_metric
+text,Prod223_4315_13199823_20251231,profit_before_tax,2024-12-31,2362913.0,Profit before tax,"2,362,913",candidate_wrong_value_and_period
+text,Prod223_4315_13199823_20251231,total_assets_less_current_liabilities,2025-12-31,4180779.0,Total assets less current liabilities,"4,180,779",no_candidate_for_metric
+text,Prod223_4315_13199823_20251231,total_assets_less_current_liabilities,2024-12-31,2967176.0,Total assets less current liabilities,"2,967,176",no_candidate_for_metric
+text,Prod223_4315_13199823_20251231,net_assets,2024-12-31,2927636.0,Net assets,"2,927,636",candidate_wrong_value_and_period
+text,Prod223_4315_13535230_20260731,total_assets_less_current_liabilities,2026-07-31,1023.0,Total assets less current liabilities,"1,023",no_candidate_for_metric
+text,Prod223_4315_13535230_20260731,total_assets_less_current_liabilities,2025-07-31,1363.0,Total assets less current liabilities,"1,363",no_candidate_for_metric
+text,Prod223_4315_13535230_20260731,net_assets,2026-07-31,1023.0,Net assets,"1,023",no_candidate_for_metric
+text,Prod223_4315_13535230_20260731,net_assets,2025-07-31,1363.0,Net assets,"1,363",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,turnover,2025-12-31,19175791.0,Turnover,"19,175,791",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,turnover,2024-12-31,20678467.0,Turnover,"20,678,467",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,profit_before_tax,2025-12-31,-732344.0,Loss before tax,"-732,344",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,profit_before_tax,2024-12-31,-150207.0,Loss before tax,"-150,207",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,total_assets_less_current_liabilities,2025-12-31,8040371.0,Total assets less current liabilities,"8,040,371",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,total_assets_less_current_liabilities,2024-12-31,8741213.0,Total assets less current liabilities,"8,741,213",no_candidate_for_metric
+text,Prod223_4316_00062473_20251231,net_assets,2024-12-31,7763285.0,Net assets,"7,763,285",candidate_wrong_value_and_period
+text,Prod223_4316_00145824_20251231,total_assets_less_current_liabilities,2025-12-31,3521490.0,Total assets less current liabilities,"3,521,490",no_candidate_for_metric
+text,Prod223_4316_00145824_20251231,total_assets_less_current_liabilities,2024-12-31,3199896.0,Total assets less current liabilities,"3,199,896",no_candidate_for_metric
+text,Prod223_4316_00145824_20251231,net_assets,2025-12-31,2238990.0,Net assets,"2,238,990",no_candidate_for_metric
+text,Prod223_4316_00145824_20251231,net_assets,2024-12-31,2481353.0,Net assets,"2,481,353",no_candidate_for_metric
+text,Prod223_4316_00594694_20251231,net_assets,2025-12-31,211417.0,Net assets,"211,417",no_candidate_for_metric
+text,Prod223_4316_00594694_20251231,net_assets,2024-12-31,160939.0,Net assets,"160,939",no_candidate_for_metric
+text,Prod223_4317_00546364_20251231,total_assets_less_current_liabilities,2025-12-31,416209.0,Total assets less current liabilities,"416,209",no_candidate_for_metric
+text,Prod223_4317_00546364_20251231,total_assets_less_current_liabilities,2024-12-31,528346.0,Total assets less current liabilities,"528,346",no_candidate_for_metric
+text,Prod223_4317_00546364_20251231,net_assets,2025-12-31,416209.0,Net assets,"416,209",no_candidate_for_metric
+text,Prod223_4317_00546364_20251231,net_assets,2024-12-31,528346.0,Net assets,"528,346",no_candidate_for_metric
+text,Prod223_4317_00591454_20251231,total_assets_less_current_liabilities,2025-12-31,7284096.0,Total assets less current liabilities,"7,284,096",no_candidate_for_metric
+text,Prod223_4317_00591454_20251231,total_assets_less_current_liabilities,2024-12-31,7483375.0,Total assets less current liabilities,"7,483,375",no_candidate_for_metric
+text,Prod223_4317_00591454_20251231,net_assets,2025-12-31,6503069.0,Net assets,"6,503,069",no_candidate_for_metric
+text,Prod223_4317_00591454_20251231,net_assets,2024-12-31,6702459.0,Net assets,"6,702,459",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,turnover,2025-12-31,5492512.0,Turnover,"5,492,512",period_found_wrong_value
+text,Prod223_4317_00591930_20251231,turnover,2024-12-31,10019048.0,Turnover,"10,019,048",candidate_wrong_value_and_period
+text,Prod223_4317_00591930_20251231,profit_before_tax,2025-12-31,-2000952.0,(Loss)/profit before taxation,"-2,000,952",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,profit_before_tax,2024-12-31,145655.0,(Loss)/profit before taxation,"145,655",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,total_assets_less_current_liabilities,2025-12-31,3593086.0,Total assets less current liabilities,"3,593,086",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,total_assets_less_current_liabilities,2024-12-31,5700925.0,Total assets less current liabilities,"5,700,925",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,net_assets,2025-12-31,3450132.0,Net assets,"3,450,132",no_candidate_for_metric
+text,Prod223_4317_00591930_20251231,net_assets,2024-12-31,5383597.0,Net assets,"5,383,597",no_candidate_for_metric
+text,Prod223_4318_00209494_20251231,total_assets_less_current_liabilities,2025-12-31,13195737.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"13,195,737",no_candidate_for_metric
+text,Prod223_4318_00209494_20251231,total_assets_less_current_liabilities,2024-12-31,13326060.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"13,326,060",no_candidate_for_metric
+text,Prod223_4318_00209494_20251231,net_assets,2025-12-31,10891984.0,NET ASSETS,"10,891,984",no_candidate_for_metric
+text,Prod223_4318_00209494_20251231,net_assets,2024-12-31,11050508.0,NET ASSETS,"11,050,508",no_candidate_for_metric
+text,Prod223_4318_00855790_20251231,total_assets_less_current_liabilities,2025-12-31,2344979.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"2,344,979",no_candidate_for_metric
+text,Prod223_4318_00855790_20251231,total_assets_less_current_liabilities,2024-12-31,2430598.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"2,430,598",no_candidate_for_metric
+text,Prod223_4318_00855790_20251231,net_assets,2025-12-31,1619115.0,NET ASSETS,"1,619,115",no_candidate_for_metric
+text,Prod223_4318_00855790_20251231,net_assets,2024-12-31,1608300.0,NET ASSETS,"1,608,300",no_candidate_for_metric
+text,Prod223_4318_00869794_20251231,total_assets_less_current_liabilities,2025-12-31,141017.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"141,017",no_candidate_for_metric
+text,Prod223_4318_00869794_20251231,total_assets_less_current_liabilities,2024-12-31,148731.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"148,731",no_candidate_for_metric
+text,Prod223_4318_00869794_20251231,net_assets,2025-12-31,-71243.0,SHAREHOLDERS' FUNDS,"-71,243",no_candidate_for_metric
+text,Prod223_4318_00869794_20251231,net_assets,2024-12-31,-63529.0,SHAREHOLDERS' FUNDS,"-63,529",no_candidate_for_metric
+text,Prod223_4318_16235251_20251231,profit_before_tax,2025-12-31,20488.0,Profit before taxation,"20,488",no_candidate_for_metric
+text,Prod223_4318_16235251_20251231,profit_before_tax,2024-12-31,5538479.0,Profit before taxation,"5,538,479",no_candidate_for_metric
+text,Prod223_4318_16235251_20251231,total_assets_less_current_liabilities,2025-12-31,9984325.0,Total assets less current liabilities,"9,984,325",no_candidate_for_metric
+text,Prod223_4318_16235251_20251231,total_assets_less_current_liabilities,2024-12-31,13800778.0,Total assets less current liabilities,"13,800,778",no_candidate_for_metric
+text,Prod223_4318_16261928_20251231,total_assets_less_current_liabilities,2025-12-31,-4329262.0,Total assets less current liabilities,"-4,329,262",no_candidate_for_metric
+text,Prod223_4318_16293352_20251231,profit_before_tax,2025-12-31,718182.0,PROFIT BEFORE TAXATION,"718,182",no_candidate_for_metric
+text,Prod223_4318_16293352_20251231,total_assets_less_current_liabilities,2025-12-31,7956106.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"7,956,106",no_candidate_for_metric
+text,Prod223_4318_16293352_20251231,net_assets,2025-12-31,1448235.0,NET ASSETS,"1,448,235",no_candidate_for_metric
+text,Prod223_4319_00589981_20251231,turnover,2024-12-31,11377220.0,TURNOVER,"11,377,220",candidate_wrong_value_and_period
+text,Prod223_4319_00589981_20251231,profit_before_tax,2025-12-31,278188.0,PROFIT BEFORE TAXATION,"278,188",no_candidate_for_metric
+text,Prod223_4319_00589981_20251231,profit_before_tax,2024-12-31,327015.0,PROFIT BEFORE TAXATION,"327,015",no_candidate_for_metric
+text,Prod223_4319_00589981_20251231,total_assets_less_current_liabilities,2025-12-31,4490389.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"4,490,389",no_candidate_for_metric
+text,Prod223_4319_00589981_20251231,total_assets_less_current_liabilities,2024-12-31,4422732.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"4,422,732",no_candidate_for_metric
+text,Prod223_4319_00589981_20251231,net_assets,2024-12-31,3871863.0,NET ASSETS,"3,871,863",candidate_wrong_value_and_period
+text,Prod223_4319_00602441_20251231,total_assets_less_current_liabilities,2025-12-31,604667.0,Total assets less current liabilities,"604,667",no_candidate_for_metric
+text,Prod223_4319_00602441_20251231,total_assets_less_current_liabilities,2024-12-31,627948.0,Total assets less current liabilities,"627,948",no_candidate_for_metric
+text,Prod223_4319_00602441_20251231,net_assets,2025-12-31,434841.0,Net assets,"434,841",no_candidate_for_metric
+text,Prod223_4319_00602441_20251231,net_assets,2024-12-31,469056.0,Net assets,"469,056",no_candidate_for_metric
+text,Prod223_4319_00614926_20251231,total_assets_less_current_liabilities,2025-12-31,26253794.0,Total assets less current liabilities,"26,253,794",no_candidate_for_metric
+text,Prod223_4319_00614926_20251231,total_assets_less_current_liabilities,2024-12-31,26628372.0,Total assets less current liabilities,"26,628,372",no_candidate_for_metric
+text,Prod223_4319_00614926_20251231,net_assets,2025-12-31,13350922.0,Net assets,"13,350,922",no_candidate_for_metric
+text,Prod223_4319_00614926_20251231,net_assets,2024-12-31,14322863.0,Net assets,"14,322,863",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,turnover,2025-12-31,21431652.0,Turnover,"21,431,652",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,turnover,2024-12-31,20302827.0,Turnover,"20,302,827",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,profit_before_tax,2025-12-31,107206.0,Profit before tax,"107,206",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,profit_before_tax,2024-12-31,95281.0,Profit before tax,"95,281",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,total_assets_less_current_liabilities,2025-12-31,2087435.0,Total assets less current liabilities,"2,087,435",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,total_assets_less_current_liabilities,2024-12-31,1656034.0,Total assets less current liabilities,"1,656,034",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,net_assets,2025-12-31,1459552.0,Net assets,"1,459,552",no_candidate_for_metric
+text,Prod223_4319_02704245_20251231,net_assets,2024-12-31,1462462.0,Net assets,"1,462,462",no_candidate_for_metric
+text,Prod223_4319_02869245_20260131,total_assets_less_current_liabilities,2026-01-31,15733258.0,Total assets less current liabilities,"15,733,258",no_candidate_for_metric
+text,Prod223_4319_02869245_20260131,total_assets_less_current_liabilities,2025-01-31,15189968.0,Total assets less current liabilities,"15,189,968",no_candidate_for_metric
+text,Prod223_4319_02869245_20260131,profit_before_tax,2026-01-31,1067849.0,Profit before taxation,"1,067,849",no_candidate_for_metric
+text,Prod223_4319_02869245_20260131,profit_before_tax,2025-01-31,703493.0,Profit before taxation,"703,493",no_candidate_for_metric
+text,Prod223_4320_00317267_20260331,turnover,2025-03-31,18518686.0,Turnover,"18,518,686",candidate_wrong_value_and_period
+text,Prod223_4320_00317267_20260331,profit_before_tax,2026-03-31,-241530.0,Loss before tax,"-241,530",no_candidate_for_metric
+text,Prod223_4320_00317267_20260331,profit_before_tax,2025-03-31,-266380.0,Loss before tax,"-266,380",no_candidate_for_metric
+text,Prod223_4320_00317267_20260331,total_assets_less_current_liabilities,2026-03-31,6179549.0,Total assets less current liabilities,"6,179,549",no_candidate_for_metric
+text,Prod223_4320_00317267_20260331,total_assets_less_current_liabilities,2025-03-31,6075340.0,Total assets less current liabilities,"6,075,340",no_candidate_for_metric
+text,Prod223_4320_00317267_20260331,net_assets,2025-03-31,5910249.0,Net assets,"5,910,249",candidate_wrong_value_and_period
+text,Prod223_4320_00465354_20260331,net_assets,2025-03-31,-85291.0,Net liabilities,"-85,291",candidate_wrong_value_and_period
+text,Prod223_4320_00888236_20260331,turnover,2025-03-31,47329451.0,Turnover,"47,329,451",candidate_wrong_value_and_period
+text,Prod223_4320_00888236_20260331,profit_before_tax,2026-03-31,4172494.0,Profit before taxation,"4,172,494",no_candidate_for_metric
+text,Prod223_4320_00888236_20260331,profit_before_tax,2025-03-31,6476919.0,Profit before taxation,"6,476,919",no_candidate_for_metric
+text,Prod223_4320_00888236_20260331,total_assets_less_current_liabilities,2026-03-31,29400101.0,Total assets less current liabilities,"29,400,101",no_candidate_for_metric
+text,Prod223_4320_00888236_20260331,total_assets_less_current_liabilities,2025-03-31,25227607.0,Total assets less current liabilities,"25,227,607",no_candidate_for_metric
+text,Prod223_4320_00888236_20260331,net_assets,2025-03-31,25033819.0,Net assets,"25,033,819",candidate_wrong_value_and_period
+text,Prod223_4321_00335313_20251231,turnover,2025-12-31,10355393.0,Turnover,"10,355,393",no_candidate_for_metric
+text,Prod223_4321_00335313_20251231,turnover,2024-12-31,10435617.0,Turnover,"10,435,617",no_candidate_for_metric
+text,Prod223_4321_00335313_20251231,profit_before_tax,2024-12-31,1422710.0,Profit before taxation,"1,422,710",candidate_wrong_value_and_period
+text,Prod223_4321_00335313_20251231,total_assets_less_current_liabilities,2025-12-31,7977840.0,Total assets less current liabilities,"7,977,840",no_candidate_for_metric
+text,Prod223_4321_00335313_20251231,total_assets_less_current_liabilities,2024-12-31,7461927.0,Total assets less current liabilities,"7,461,927",no_candidate_for_metric
+text,Prod223_4321_00335313_20251231,net_assets,2025-12-31,7845329.0,Net assets,"7,845,329",period_found_wrong_value
+text,Prod223_4321_00335313_20251231,net_assets,2024-12-31,7373541.0,Net assets,"7,373,541",candidate_wrong_value_and_period
+text,Prod223_4321_00504587_20260405,turnover,2025-04-05,169633076.0,REVENUE,"169,633,076",candidate_wrong_value_and_period
+text,Prod223_4321_00504587_20260405,profit_before_tax,2026-04-05,7915267.0,PROFIT BEFORE TAXATION,"7,915,267",period_found_wrong_value
+text,Prod223_4321_00504587_20260405,profit_before_tax,2025-04-05,6508111.0,PROFIT BEFORE TAXATION,"6,508,111",candidate_wrong_value_and_period
+text,Prod223_4321_00504587_20260405,total_assets_less_current_liabilities,2026-04-05,32089018.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"32,089,018",no_candidate_for_metric
+text,Prod223_4321_00504587_20260405,total_assets_less_current_liabilities,2025-04-05,24536896.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"24,536,896",no_candidate_for_metric
+text,Prod223_4321_00504587_20260405,net_assets,2026-04-05,28247545.0,NET ASSETS,"28,247,545",no_candidate_for_metric
+text,Prod223_4321_00504587_20260405,net_assets,2025-04-05,22056642.0,NET ASSETS,"22,056,642",no_candidate_for_metric
+text,Prod223_4321_00568996_20260405,profit_before_tax,2026-04-05,21122769.0,PROFIT BEFORE TAXATION,"21,122,769",period_found_wrong_value
+text,Prod223_4321_00568996_20260405,profit_before_tax,2025-04-05,23801584.0,PROFIT BEFORE TAXATION,"23,801,584",candidate_wrong_value_and_period
+text,Prod223_4321_00568996_20260405,total_assets_less_current_liabilities,2026-04-05,81685474.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"81,685,474",no_candidate_for_metric
+text,Prod223_4321_00568996_20260405,total_assets_less_current_liabilities,2025-04-05,60022975.0,TOTAL ASSETS LESS CURRENT LIABILITIES,"60,022,975",no_candidate_for_metric
+text,Prod223_4321_00568996_20260405,net_assets,2026-04-05,64909293.0,NET ASSETS,"64,909,293",no_candidate_for_metric
+text,Prod223_4321_00568996_20260405,net_assets,2025-04-05,50163596.0,NET ASSETS,"50,163,596",no_candidate_for_metric
+fusion,Prod223_4312_SC470578_20251231,total_assets_less_current_liabilities,2024-12-31,3901576.0,Total assets less current liabilities,"3,901,576",candidate_wrong_value_and_period
+fusion,Prod223_4312_SC470578_20251231,net_assets,2025-12-31,3685245.0,Total charity funds,"3,685,245",no_candidate_for_metric
+fusion,Prod223_4312_SC470578_20251231,net_assets,2024-12-31,3901576.0,Total charity funds,"3,901,576",no_candidate_for_metric
+fusion,Prod223_4312_SO304828_20251231,turnover,2025-12-31,0.0,Turnover,0,candidate_wrong_value_and_period
+fusion,Prod223_4312_SO304828_20251231,profit_before_tax,2025-12-31,-38348.0,Loss for the year before members' remuneration and profit shares,"-38,348",no_candidate_for_metric
+fusion,Prod223_4312_SO304828_20251231,profit_before_tax,2024-12-31,-20970.0,Loss for the year before members' remuneration and profit shares,"-20,970",no_candidate_for_metric
+fusion,Prod223_4312_SO304828_20251231,net_assets,2025-12-31,523140.0,Net assets attributable to members,"€ 523,140",no_candidate_for_metric
+fusion,Prod223_4312_SO304828_20251231,net_assets,2024-12-31,561488.0,Net assets attributable to members,"€ 561,488",no_candidate_for_metric
+fusion,Prod223_4313_00689200_20260228,total_assets_less_current_liabilities,2025-02-28,2085212.0,Total assets less current liabilities,"2,085,212",candidate_wrong_value_and_period
+fusion,Prod223_4313_00689200_20260228,net_assets,2025-02-28,1826670.0,Net assets,"1,826,670",candidate_wrong_value_and_period
+fusion,Prod223_4313_00709252_20260331,total_assets_less_current_liabilities,2025-03-31,2212454.0,Total assets less current liabilities,"2,212,454",candidate_wrong_value_and_period
+fusion,Prod223_4313_00709252_20260331,net_assets,2025-03-31,1967624.0,Net assets,"1,967,624",candidate_wrong_value_and_period
+fusion,Prod223_4314_00638329_20250930,total_assets_less_current_liabilities,2024-09-30,174309.0,Total assets less current liabilities,"174,309",candidate_wrong_value_and_period
+fusion,Prod223_4314_00638329_20250930,net_assets,2024-09-30,39644.0,Total equity,"39,644",candidate_wrong_value_and_period
+fusion,Prod223_4315_00163590_20260331,total_assets_less_current_liabilities,2025-03-31,1652674.0,Total assets less current liabilities,"1,652,674",candidate_wrong_value_and_period
+fusion,Prod223_4315_00163590_20260331,net_assets,2025-03-31,1474262.0,Net assets,"1,474,262",candidate_wrong_value_and_period
+fusion,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2025-12-31,18065.0,Total assets less current liabilities,"18,065",value_found_period_missing
+fusion,Prod223_4315_13094700_20251231,total_assets_less_current_liabilities,2024-12-31,58226.0,Total assets less current liabilities,"58,226",value_found_period_missing
+fusion,Prod223_4315_13094700_20251231,net_assets,2024-12-31,48410.0,NET ASSETS/(LIABILITIES),"48,410",value_found_period_missing
+fusion,Prod223_4317_00591930_20251231,turnover,2024-12-31,10019048.0,Turnover,"10,019,048",candidate_wrong_value_and_period
+fusion,Prod223_4317_00591930_20251231,profit_before_tax,2025-12-31,-2000952.0,(Loss)/profit before taxation,"-2,000,952",no_candidate_for_metric
+fusion,Prod223_4317_00591930_20251231,profit_before_tax,2024-12-31,145655.0,(Loss)/profit before taxation,"145,655",no_candidate_for_metric
+fusion,Prod223_4317_00591930_20251231,total_assets_less_current_liabilities,2024-12-31,5700925.0,Total assets less current liabilities,"5,700,925",candidate_wrong_value_and_period
+fusion,Prod223_4317_00591930_20251231,net_assets,2024-12-31,5383597.0,Net assets,"5,383,597",candidate_wrong_value_and_period
+fusion,Prod223_4318_00869794_20251231,net_assets,2025-12-31,-71243.0,SHAREHOLDERS' FUNDS,"-71,243",no_candidate_for_metric
+fusion,Prod223_4318_00869794_20251231,net_assets,2024-12-31,-63529.0,SHAREHOLDERS' FUNDS,"-63,529",no_candidate_for_metric
+fusion,Prod223_4318_16235251_20251231,turnover,2025-12-31,30445159.0,Turnover,"30,445,159",period_found_wrong_value
+fusion,Prod223_4318_16235251_20251231,turnover,2024-12-31,26137811.0,Turnover,"26,137,811",period_found_wrong_value
+fusion,Prod223_4318_16235251_20251231,profit_before_tax,2025-12-31,20488.0,Profit before taxation,"20,488",value_found_period_missing
+fusion,Prod223_4318_16235251_20251231,profit_before_tax,2024-12-31,5538479.0,Profit before taxation,"5,538,479",value_found_period_missing
+fusion,Prod223_4319_00602441_20251231,total_assets_less_current_liabilities,2024-12-31,627948.0,Total assets less current liabilities,"627,948",candidate_wrong_value_and_period
+fusion,Prod223_4319_00602441_20251231,net_assets,2024-12-31,469056.0,Net assets,"469,056",candidate_wrong_value_and_period
+fusion,Prod223_4319_02869245_20260131,total_assets_less_current_liabilities,2025-01-31,15189968.0,Total assets less current liabilities,"15,189,968",candidate_wrong_value_and_period
+fusion,Prod223_4319_02869245_20260131,profit_before_tax,2025-01-31,703493.0,Profit before taxation,"703,493",candidate_wrong_value_and_period
+fusion,Prod223_4321_00335313_20251231,turnover,2024-12-31,10435617.0,Turnover,"10,435,617",candidate_wrong_value_and_period
+fusion,Prod223_4321_00335313_20251231,profit_before_tax,2024-12-31,1422710.0,Profit before taxation,"1,422,710",candidate_wrong_value_and_period
+fusion,Prod223_4321_00335313_20251231,total_assets_less_current_liabilities,2024-12-31,7461927.0,Total assets less current liabilities,"7,461,927",candidate_wrong_value_and_period
+fusion,Prod223_4321_00335313_20251231,net_assets,2024-12-31,7373541.0,Net assets,"7,373,541",candidate_wrong_value_and_period

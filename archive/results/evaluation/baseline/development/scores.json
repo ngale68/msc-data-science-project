@@ -1,0 +1,106 @@
+{
+  "split": "development",
+  "version": "baseline",
+  "documents": 40,
+  "bootstrap_reps": 10000,
+  "seed": 20260921,
+  "systems": {
+    "table": {
+      "gold_records": 221,
+      "predicted_records": 4,
+      "incomplete_candidates": 290,
+      "tp": 4,
+      "fp": 0,
+      "fn": 217,
+      "precision": 1.0,
+      "recall": 0.01809954751131222,
+      "micro_f1": 0.03555555555555556,
+      "macro_f1": 0.05405405405405405,
+      "fn_causes": {
+        "value_found_period_missing": 105,
+        "value_found_period_year_only": 57,
+        "no_candidate_for_metric": 54,
+        "candidate_wrong_value_and_period": 1
+      },
+      "fp_causes": {},
+      "micro_f1_ci95": [
+        0.0,
+        0.1095890410958904
+      ]
+    },
+    "text": {
+      "gold_records": 221,
+      "predicted_records": 0,
+      "incomplete_candidates": 13,
+      "tp": 0,
+      "fp": 0,
+      "fn": 221,
+      "precision": 0.0,
+      "recall": 0.0,
+      "micro_f1": 0.0,
+      "macro_f1": 0.0,
+      "fn_causes": {
+        "no_candidate_for_metric": 204,
+        "candidate_wrong_value_and_period": 12,
+        "value_found_period_missing": 5
+      },
+      "fp_causes": {},
+      "micro_f1_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "fusion": {
+      "gold_records": 221,
+      "predicted_records": 4,
+      "incomplete_candidates": 303,
+      "tp": 4,
+      "fp": 0,
+      "fn": 217,
+      "precision": 1.0,
+      "recall": 0.01809954751131222,
+      "micro_f1": 0.03555555555555556,
+      "macro_f1": 0.05405405405405405,
+      "fn_causes": {
+        "value_found_period_missing": 106,
+        "value_found_period_year_only": 57,
+        "no_candidate_for_metric": 48,
+        "candidate_wrong_value_and_period": 6
+      },
+      "fp_causes": {},
+      "micro_f1_ci95": [
+        0.0,
+        0.1095890410958904
+      ]
+    }
+  },
+  "paired_differences": {
+    "fusion_minus_table": {
+      "observed": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "fusion_minus_text": {
+      "observed": 0.03555555555555556,
+      "ci95": [
+        0.0,
+        0.1095890410958904
+      ]
+    },
+    "table_minus_text": {
+      "observed": 0.03555555555555556,
+      "ci95": [
+        0.0,
+        0.1095890410958904
+      ]
+    }
+  },
+  "gold_status_counts": {
+    "present": 113,
+    "not_applicable_charity": 6,
+    "not_disclosed_exempt": 36,
+    "not_found": 5
+  }
+}

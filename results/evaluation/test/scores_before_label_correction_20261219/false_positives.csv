@@ -1,0 +1,35 @@
+system,doc_id,metric,period_end,value,unit,raw_label,raw_value,source_ref,cause
+table,Prod223_4301_SC449697_20251221,total_assets_less_current_liabilities,2024-12-21,-147154.0,GBP,Total assets less current liabilities,"( 147,154 )",table:line1080:8,period_not_in_gold
+table,Prod223_4301_SC449697_20251221,net_assets,2024-12-21,-147154.0,GBP,Net liabilities,"( 147,154 )",table:line1171:8,period_not_in_gold
+table,Prod223_4303_00038559_20260331,total_assets_less_current_liabilities,2026-03-31,4962909.0,GBP,TOTAL ASSETS LESS CURRENT LIABILITIES,"4,962,909",table:line2575:5,wrong_value_for_gold_period
+table,Prod223_4303_00038559_20260331,total_assets_less_current_liabilities,2025-03-31,5306151.0,GBP,TOTAL ASSETS LESS CURRENT LIABILITIES,"5,306,151",table:line2577:5,wrong_value_for_gold_period
+table,Prod223_4303_00038559_20260331,net_assets,2026-03-31,3899037.0,GBP,NET ASSETS,"3,899,037",table:line2649:5,wrong_value_for_gold_period
+table,Prod223_4303_00038559_20260331,net_assets,2025-03-31,4538532.0,GBP,NET ASSETS,"4,538,532",table:line2651:5,wrong_value_for_gold_period
+table,Prod223_4303_00058584_20251231,total_assets_less_current_liabilities,2025-12-31,47456.0,GBP,Total assets less current liabilities,"47,456",table:line1672:8,wrong_value_for_gold_period
+table,Prod223_4303_00058584_20251231,net_assets,2025-12-31,47456.0,GBP,Net assets,"47,456",table:line1763:8,wrong_value_for_gold_period
+table,Prod223_4305_00302828_20260201,total_assets_less_current_liabilities,2026-02-02,17974246.0,GBP,Total assets less current liabilities,"17,974,246",positioned:line1:75307,period_not_in_gold
+table,Prod223_4305_00302828_20260201,total_assets_less_current_liabilities,2026-02-01,17898641.0,GBP,Total assets less current liabilities,"17,898,641",positioned:line1:75550,wrong_value_for_gold_period
+table,Prod223_4305_00302828_20260201,net_assets,2026-02-02,17307891.0,GBP,Net assets,"17,307,891",positioned:line1:77177,period_not_in_gold
+table,Prod223_4305_00302828_20260201,net_assets,2026-02-01,17232286.0,GBP,Net assets,"17,232,286",positioned:line1:77407,wrong_value_for_gold_period
+table,Prod223_4307_16267896_20260331,turnover,2025-03-31,75344547.0,GBP,Turnover,"75,344,547",table:line5083:8,period_not_in_gold
+text,Prod223_4300_05247414_20251231,profit_before_tax,2025-12-31,6100000.0,GBP,Profit before tax,£6.1 m,narrative:line1,wrong_value_for_gold_period
+text,Prod223_4301_00148350_20251231,profit_before_tax,2025-12-31,-1300000.0,GBP,profit before tax,£1.3 m,narrative:line1,wrong_value_for_gold_period
+text,Prod223_4301_00396804_20251231,profit_before_tax,2025-12-31,-1300000.0,GBP,profit before tax,£1.3 m,narrative:line1,wrong_value_for_gold_period
+text,Prod223_4303_00039402_20251231,profit_before_tax,2024-12-31,-393690.0,GBP,loss before taxation,"£393,690",narrative:line650,wrong_value_for_gold_period
+text,Prod223_4304_SC556928_20260331,turnover,2026-03-31,23263436.0,GBP,Turnover,"£23,263,436",narrative:line647,wrong_value_for_gold_period
+text,Prod223_4304_SC556928_20260331,profit_before_tax,2026-03-31,667515.0,GBP,Profit before tax,"£667,515",narrative:line661,wrong_value_for_gold_period
+text,Prod223_4306_00388866_20251231,turnover,2025-12-31,21709000.0,GBP,turnover,"£21,709,000",narrative:line1,wrong_value_for_gold_period
+fusion,Prod223_4301_SC449697_20251221,total_assets_less_current_liabilities,2024-12-21,-147154.0,GBP,Total assets less current liabilities,"( 147,154 )",table:line1080:8,period_not_in_gold
+fusion,Prod223_4301_SC449697_20251221,net_assets,2024-12-21,-147154.0,GBP,Net liabilities,"( 147,154 )",table:line1171:8,period_not_in_gold
+fusion,Prod223_4303_00038559_20260331,total_assets_less_current_liabilities,2026-03-31,4962909.0,GBP,TOTAL ASSETS LESS CURRENT LIABILITIES,"4,962,909",table:line2575:5,wrong_value_for_gold_period
+fusion,Prod223_4303_00038559_20260331,total_assets_less_current_liabilities,2025-03-31,5306151.0,GBP,TOTAL ASSETS LESS CURRENT LIABILITIES,"5,306,151",table:line2577:5,wrong_value_for_gold_period
+fusion,Prod223_4303_00038559_20260331,net_assets,2026-03-31,3899037.0,GBP,NET ASSETS,"3,899,037",table:line2649:5,wrong_value_for_gold_period
+fusion,Prod223_4303_00038559_20260331,net_assets,2025-03-31,4538532.0,GBP,NET ASSETS,"4,538,532",table:line2651:5,wrong_value_for_gold_period
+fusion,Prod223_4303_00039402_20251231,profit_before_tax,2024-12-31,-393690.0,GBP,loss before taxation,"£393,690",narrative:line650,wrong_value_for_gold_period
+fusion,Prod223_4303_00058584_20251231,total_assets_less_current_liabilities,2025-12-31,47456.0,GBP,Total assets less current liabilities,"47,456",table:line1672:8,wrong_value_for_gold_period
+fusion,Prod223_4303_00058584_20251231,net_assets,2025-12-31,47456.0,GBP,Net assets,"47,456",table:line1763:8,wrong_value_for_gold_period
+fusion,Prod223_4305_00302828_20260201,total_assets_less_current_liabilities,2026-02-02,17974246.0,GBP,Total assets less current liabilities,"17,974,246",positioned:line1:75307,period_not_in_gold
+fusion,Prod223_4305_00302828_20260201,total_assets_less_current_liabilities,2026-02-01,17898641.0,GBP,Total assets less current liabilities,"17,898,641",positioned:line1:75550,wrong_value_for_gold_period
+fusion,Prod223_4305_00302828_20260201,net_assets,2026-02-02,17307891.0,GBP,Net assets,"17,307,891",positioned:line1:77177,period_not_in_gold
+fusion,Prod223_4305_00302828_20260201,net_assets,2026-02-01,17232286.0,GBP,Net assets,"17,232,286",positioned:line1:77407,wrong_value_for_gold_period
+fusion,Prod223_4307_16267896_20260331,turnover,2025-03-31,75344547.0,GBP,Turnover,"75,344,547",table:line5083:8,period_not_in_gold

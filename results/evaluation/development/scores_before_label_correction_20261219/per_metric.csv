@@ -1,0 +1,13 @@
+system,metric,gold,predicted,tp,fp,fn,precision,recall,f1
+table,turnover,35,32,29,3,6,0.9062,0.8286,0.8657
+table,profit_before_tax,35,29,27,2,8,0.931,0.7714,0.8438
+table,total_assets_less_current_liabilities,74,63,61,2,13,0.9683,0.8243,0.8905
+table,net_assets,78,63,60,3,18,0.9524,0.7692,0.8511
+text,turnover,35,18,15,3,20,0.8333,0.4286,0.566
+text,profit_before_tax,35,7,5,2,30,0.7143,0.1429,0.2381
+text,total_assets_less_current_liabilities,74,0,0,0,74,0.0,0.0,0.0
+text,net_assets,78,15,13,2,65,0.8667,0.1667,0.2796
+fusion,turnover,35,35,30,5,5,0.8571,0.8571,0.8571
+fusion,profit_before_tax,35,29,27,2,8,0.931,0.7714,0.8438
+fusion,total_assets_less_current_liabilities,74,63,61,2,13,0.9683,0.8243,0.8905
+fusion,net_assets,78,65,62,3,16,0.9538,0.7949,0.8671

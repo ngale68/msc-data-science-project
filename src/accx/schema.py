@@ -1,3 +1,20 @@
+"""Shared candidate schema for the table, text and fusion systems.
+
+Every system writes its output as JSON Lines, one Candidate per line, using
+this module. Keeping a single schema means fusion and score.py never have to
+know which system produced a record.
+
+Conventions
+-----------
+- ``value`` is in whole pounds after scaling and with the sign applied.
+  Example: a table cell "(1,234)" under a "£'000" header becomes
+  value=-1234000.0, raw_value="(1,234)", scale=1000.
+- ``period_end`` is an ISO date string, YYYY-MM-DD.
+- ``raw_value`` and ``scale`` are kept so that score.py can work out how
+  precisely the figure was stated (see ``stated_precision``). A narrative
+  "£6.98m" has raw_value="6.98", scale=1_000_000, so it is precise to £10,000.
+"""
+
 from __future__ import annotations
 
 import json

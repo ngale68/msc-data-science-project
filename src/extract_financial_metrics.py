@@ -1,10 +1,13 @@
-"""Extract inspectable table, narrative and fused financial-record candidates."""
+"""Extract financial metrics from visible filing tables and narrative text."""
+
+from __future__ import annotations
 
 import argparse
 import copy
 import json
 import re
-from datetime import datetime
+from collections import Counter
+from datetime import date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 
@@ -12,7 +15,25 @@ from bs4 import BeautifulSoup
 
 from preprocessing.audit_discovery_corpus import METRIC_LABEL_PATTERNS
 
+MONTHS = ("january|february|march|april|may|june|july|august|september|october|"
+          "november|december")
+DATE_TXT = rf"(\d{{1,2}})(?:st|nd|rd|th)?\s+({MONTHS})\s+((?:19|20)\d{{2}})"
+PERIOD_PHRASE = re.compile(
+    rf"\b(?:year|period|months|weeks|ended|ending|as\s+at)\b[^.\n]{{0,40}}?\b{DATE_TXT}", re.I)
+ANY_DATE = re.compile(rf"\b{DATE_TXT}\b", re.I)
+MONTH_NUM = {m: i for i, m in enumerate(MONTHS.split("|"), start=1)}
+YEAR_ONLY = re.compile(r"\b((?:19|20)\d{2})\b")
+NOTE_REF = re.compile(r"^\d{1,3}[a-z]?$", re.I)
+TOP = re.compile(r"(?:^|;)\s*top\s*:\s*(-?[\d.]+)", re.I)
+LEFT = re.compile(r"(?:^|;)\s*left\s*:\s*(-?[\d.]+)", re.I)
+WIDTH = re.compile(r"(?:^|;)\s*width\s*:\s*(-?[\d.]+)", re.I)
+MONEY = re.compile(
+    r"(?P<cur>£|GBP|€|EUR|\$|USD)\s?(?P<num>\(?-?\d[\d,]*(?:\.\d+)?\)?)"
+    r"(?:\s?(?P<sc>bn|billion|million|thousand|m|k)\b)?", re.I)
+WINDOW = 4000
 
+
+# ------------------------------------------------------------------ shared parsing
 YEAR = re.compile(r"\b(?:19|20)\d{2}\b")
 DATE = re.compile(
     r"\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|"
@@ -39,14 +60,6 @@ NARRATIVE_METRICS = {
     "net_assets": r"net assets|net liabilities|total equity|capital and reserves|"
     r"shareholders['’]? funds",
 }
-NARRATIVE_VALUE = re.compile(
-    r"^\s*(?:was|were|is|are|amounted to|totalled|totaled|"
-    r"increased to|decreased to|fell to|rose to|of|:)\s*"
-    r"(?P<value>(?:£|GBP|€|EUR|\$|USD)\s*"
-    r"\(?\s*[+\-−]?\s*(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?\s*\)?"
-    r"(?:\s*(?:thousand|million|billion|k|m|bn))?)(?!\d|,\d|\.\d)",
-    re.IGNORECASE,
-)
 CURRENCIES = {"£": "GBP", "GBP": "GBP", "€": "EUR", "EUR": "EUR",
               "$": "USD", "USD": "USD"}
 SCALES = {"": 1, "k": 1000, "thousand": 1000, "m": 1000000,
@@ -165,7 +178,7 @@ def period_in(text):
 
 
 def period_type(metric):
-    return ("duration" if metric in {"turnover", "profit_before_tax"} else "instant")
+    return "duration" if metric in {"turnover", "profit_before_tax"} else "instant"
 
 
 def grid_for_table(table):
@@ -199,192 +212,431 @@ def grid_for_table(table):
     return grid
 
 
-def table_candidates(soup, document_id):
-    candidates = []
-    for table_index, table in enumerate(soup.find_all("table")):
+# --------------------------------------------------------------------------- dates
+def to_date(day: str, month: str, year: str) -> date | None:
+    try:
+        return date(int(year), MONTH_NUM[month.lower()], int(day))
+    except (KeyError, ValueError):
+        return None
+
+
+def one_year_before(d: date) -> date:
+    try:
+        return d.replace(year=d.year - 1)
+    except ValueError:  # 29 February
+        return d.replace(year=d.year - 1, day=28)
+
+
+RANGE = re.compile(rf"\b{DATE_TXT}\s*(?:to|until|-|–)\s*{DATE_TXT}", re.I)
+
+
+class Period(tuple):
+    """(end, prior_end). prior_end is the day before the current start when a
+    'from X to Y' range is stated, otherwise one year before the end."""
+
+    @property
+    def end(self) -> date:
+        return self[0]
+
+    @property
+    def prior(self) -> date:
+        return self[1]
+
+
+def period_dates(text: str) -> list[Period]:
+    found = []
+    for m in RANGE.finditer(text):
+        start, end = to_date(*m.groups()[:3]), to_date(*m.groups()[3:])
+        if start and end and start < end:
+            found.append(Period((end, start - timedelta(days=1))))
+    rest = RANGE.sub(" ", text)
+    for m in PERIOD_PHRASE.finditer(rest):
+        d = to_date(*m.groups())
+        if d:
+            found.append(Period((d, one_year_before(d))))
+    return found
+
+
+def _best(found: list[Period], key) -> Period | None:
+    if not found:
+        return None
+    end = key(found)
+    ranged = [p for p in found if p.end == end and p.prior != one_year_before(end)]
+    return ranged[0] if ranged else Period((end, one_year_before(end)))
+
+
+def latest_period(text: str) -> Period | None:
+    return _best(period_dates(text), lambda f: max(p.end for p in f))
+
+
+def main_period(text: str) -> Period | None:
+    """Filing-wide reporting period: most frequent end date, latest on ties."""
+    found = period_dates(text)
+    c = Counter(p.end for p in found)
+    return _best(found, lambda f: max(d for d, n in c.items() if n == max(c.values())))
+
+
+def preceding_text(node, limit: int = WINDOW) -> str:
+    parts, total = [], 0
+    for s in node.find_all_previous(string=True):
+        t = s.strip()
+        if not t:
+            continue
+        parts.append(t)
+        total += len(t) + 1
+        if total >= limit:
+            break
+    return " ".join(reversed(parts))
+
+
+def resolve_period(header: str, position: int | None, n_values: int, current: date | None):
+    """Return (period_end, period_raw, how) for one amount, or (None, '', reason)."""
+    p = period_in(header) if header else {"period_end": "", "period_year": ""}
+    if p.get("period_end"):
+        return p["period_end"], p["period_raw"], "header_date"
+    if current is None:
+        return None, "", "no_statement_period"
+    end, prior = current.end, current.prior
+    if p.get("period_year"):
+        y = int(p["period_year"])
+        if y == end.year:
+            return end.isoformat(), p["period_year"], "header_year"
+        if y == prior.year:
+            return prior.isoformat(), p["period_year"], "header_year"
+        return None, p["period_year"], "header_year_unmatched"
+    if position is not None and n_values <= 2:
+        return (end if position == 0 else prior).isoformat(), "", "column_order"
+    return None, "", "ambiguous_columns"
+
+
+def with_dates(cand: dict, end: str) -> dict:
+    cand["period_end"] = end
+    cand["period_year"] = end[:4]
+    if cand["period_type"] == "duration":
+        e = date.fromisoformat(end)
+        cand["period_start"] = (one_year_before(e) + timedelta(days=1)).isoformat()
+    return cand
+
+
+# --------------------------------------------------------------------- table rows
+def html_rows(soup):
+    """Yield (label, label_node, [(value_text, header_text, node)], prior_rows_text)."""
+    for table in soup.find_all("table"):
         grid = grid_for_table(table)
-        for row_index, row in enumerate(grid):
-            seen = set()
-            for column, (cell, _) in sorted(row.items()):
-                if id(cell) in seen:
-                    continue
-                seen.add(id(cell))
+        for r, row in enumerate(grid):
+            cells, seen = [], set()
+            for col, (cell, _) in sorted(row.items()):
+                if id(cell) not in seen:
+                    seen.add(id(cell))
+                    cells.append((col, cell))
+            for i, (col, cell) in enumerate(cells):
                 label = text_of(cell)
-                metric = metric_for_label(label)
-                if not metric:
+                if not metric_for_label(label):
                     continue
-                for value_column, (value_cell, cell_index) in sorted(row.items()):
-                    if value_column <= column or id(value_cell) in seen:
+                values = []
+                for vcol, vcell in cells[i + 1:]:
+                    raw = text_of(vcell)
+                    if not raw or not AMOUNT.fullmatch(raw):
                         continue
-                    seen.add(id(value_cell))
-                    raw = text_of(value_cell)
-                    if not AMOUNT.fullmatch(raw):
+                    headers = [text_of(hr[vcol][0]) for hr in grid[:r] if vcol in hr]
+                    if any(re.fullmatch(r"notes?", h, re.I) for h in headers):
                         continue
-                    headers = []
-                    for header_row in grid[:row_index]:
-                        if value_column in header_row:
-                            header = text_of(header_row[value_column][0])
-                            if header:
-                                headers.append(header)
-                    # A numeric note column is not a financial value column.
-                    if any(re.fullmatch(r"notes?", h, re.IGNORECASE) for h in headers):
-                        continue
-                    header_text = " ".join(headers)
-                    period = period_in(header_text)
-                    unit_text = " ".join(
-                        text_of(c) for prior in grid[:row_index]
-                        for c, _ in prior.values()
-                    )
-                    unit = unit_in(header_text) or unit_in(unit_text)
-                    amount = amount_in(raw, unit, label)
-                    if amount is None:
-                        continue
-                    reference = f"table[{table_index}]/tr[{row_index}]/cell[{cell_index}]"
-                    candidates.append({
-                        "document_id": document_id, "metric_normalized": metric,
-                        "raw_label": label, **amount, **period,
-                        "period_type": period_type(metric),
-                        "source_type": "table", "source_reference": reference,
-                        "evidence_quote": " | ".join(
-                            text_of(item[0]) for _, item in sorted(row.items())
-                        ),
-                        "header_evidence": header_text,
-                    })
-    return candidates
+                    values.append((raw, " ".join(h for h in headers if h), vcell))
+                prior = " ".join(text_of(c) for hr in grid[:r] for c, _ in hr.values())
+                yield label, cell, values, prior
+                break
 
 
-def narrative_candidates(soup, document_id):
-    candidates, contexts = [], []
-    nodes = soup.find_all(["p", "div", "li", "h1", "h2", "h3", "h4"])
-    for index, node in enumerate(nodes):
-        if node.find_parent("table") or node.find(["p", "div", "li"]):
+def positioned_rows(soup):
+    """Rebuild label/amount lines from absolutely positioned boxes."""
+    boxes = []
+    for el in soup.find_all(style=TOP):
+        st = el.get("style", "")
+        l = LEFT.search(st)
+        if not l or el.find(style=TOP):
+            continue
+        txt = text_of(el)
+        if not txt:
+            continue
+        w = WIDTH.search(st)
+        left = float(l.group(1))
+        boxes.append({"el": el, "parent": id(el.parent), "top": float(TOP.search(st).group(1)),
+                      "left": left, "right": left + (float(w.group(1)) if w else 40.0), "text": txt})
+    if len(boxes) < 20:
+        return
+    by_parent = {}
+    for b in boxes:
+        by_parent.setdefault(b["parent"], []).append(b)
+    for page in by_parent.values():
+        page.sort(key=lambda b: (b["top"], b["left"]))
+        lines, cur = [], []
+        for b in page:
+            if cur and abs(b["top"] - cur[0]["top"]) > 2.0:
+                lines.append(cur)
+                cur = []
+            cur.append(b)
+        if cur:
+            lines.append(cur)
+        for li, line in enumerate(lines):
+            line.sort(key=lambda b: b["left"])
+            for i, b in enumerate(line):
+                if not metric_for_label(b["text"]):
+                    continue
+                values = []
+                for v in line[i + 1:]:
+                    if not AMOUNT.fullmatch(v["text"]):
+                        continue
+                    head = []
+                    for above in reversed(lines[max(0, li - 40):li]):
+                        for h in above:
+                            if h["left"] < v["right"] and h["right"] > v["left"] and not AMOUNT.fullmatch(h["text"]):
+                                if YEAR_ONLY.search(h["text"]) or re.search(r"[£€$]|GBP|EUR|USD", h["text"]):
+                                    head.insert(0, h["text"])
+                        if any(YEAR_ONLY.search(x) for x in head) and any(re.search(r"[£€$]", x) for x in head):
+                            break
+                    values.append((v["text"], " ".join(head[-3:]), v["el"]))
+                prior = " ".join(h["text"] for ln in lines[max(0, li - 15):li] for h in ln)
+                yield b["text"], b["el"], values, prior
+                break
+
+
+def table_candidates(soup, document_id, doc_period=None, allow_doc_period=False):
+    out = []
+    for source, rows in (("table", html_rows(soup)), ("positioned", positioned_rows(soup))):
+        for label, node, values, prior in rows:
+            metric = metric_for_label(label)
+            if len(values) >= 3 and NOTE_REF.fullmatch(values[0][0].strip()):
+                values = values[1:]
+            if not values:
+                continue
+            context = preceding_text(node)
+            current = latest_period(context + " " + prior)
+            flags = []
+            if current is None and allow_doc_period and doc_period:
+                current, flags = doc_period, ["period_from_text"]
+            header_unit = None
+            for pos, (raw, header, vnode) in enumerate(values):
+                end, praw, how = resolve_period(header, pos, len(values), current)
+                unit = unit_in(header) or unit_in(prior) or unit_in(context[-1500:])
+                header_unit = header_unit or unit
+                amount = amount_in(raw, unit, label)
+                if amount is None:
+                    continue
+                cand = {
+                    "document_id": document_id, "metric_normalized": metric, "raw_label": label,
+                    **amount, "period_raw": praw, "period_start": "", "period_end": "",
+                    "period_year": "", "period_type": period_type(metric), "source_type": "table",
+                    "source_reference": f"{source}:line{getattr(vnode, 'sourceline', 0)}:"
+                                        f"{getattr(vnode, 'sourcepos', 0)}",
+                    "evidence_quote": f"{label} | " + " | ".join(v[0] for v in values),
+                    "header_evidence": header, "period_rule": how, "flags": list(flags),
+                    "_order": (getattr(vnode, "sourceline", 0) or 0, getattr(vnode, "sourcepos", 0) or 0),
+                }
+                if end:
+                    with_dates(cand, end)
+                out.append(cand)
+    out.sort(key=lambda c: c["_order"])
+    return out
+
+
+# ---------------------------------------------------------------------- narrative
+def prose_nodes(soup):
+    seen = set()
+    for node in soup.find_all(["p", "div", "li", "td", "span"]):
+        if node.find(["p", "div", "li", "table", "td"]):
+            continue
+        if node.name == "span" and node.find_parent(["p", "div", "li", "td"]):
             continue
         text = text_of(node)
-        if not text:
+        if len(text.split()) < 8 or text in seen:
             continue
-        reference = f"narrative_element[{index}]"
-        for metric, pattern in NARRATIVE_METRICS.items():
-            for match in re.finditer(rf"\b(?:{pattern})\b", text, re.IGNORECASE):
-                # Limit context to the same sentence, without splitting decimals.
-                start = max(text.rfind(". ", 0, match.start()), text.rfind("; ", 0, match.start())) + 1
-                end_match = re.search(r"[.;](?:\s|$)", text[match.end():])
-                end = match.end() + end_match.start() if end_match else len(text)
-                sentence = text[start:end].strip()
-                period = period_in(sentence)
-                unit = unit_in(sentence)
-                context = {
-                    "document_id": document_id, "metric_normalized": metric,
-                    "raw_label": match.group(), **period,
-                    "period_type": period_type(metric),
-                    "unit_raw": unit[2] if unit else "",
-                    "unit_normalized": unit[0] if unit else "",
-                    "unit_scale": unit[1] if unit else None,
-                    "unit_convention": bool(re.search(
-                        r"\b(?:in|using)\s+(?:£|GBP|€|EUR|\$|USD)"
-                        r"(?:\s*['’]000s?|\s+(?:thousands?|millions?|billions?))?"
-                        r"(?!\s*[\d.,])",
-                        sentence, re.IGNORECASE,
-                    )),
-                    "source_type": "narrative", "source_reference": reference,
-                    "evidence_quote": sentence,
-                }
-                contexts.append(context)
-                value_match = NARRATIVE_VALUE.match(text[match.end():end])
-                if value_match:
-                    amount = amount_in(value_match.group("value"), label=match.group())
-                    if amount is not None:
-                        candidates.append({**context, **amount})
-    return candidates, contexts
+        seen.add(text)
+        yield node, text
 
 
-def fuse_candidates(tables, narratives, contexts):
-    fused = copy.deepcopy(tables + narratives)
-    for candidate in fused:
-        candidate["supporting_references"] = [candidate["source_reference"]]
-        candidate["fusion_status"] = "single_source"
-        candidate["fusion_reasons"] = []
+def money_value(m) -> tuple[str, str]:
+    return m.group(0), (m.group("sc") or "")
 
-    # Context can resolve a missing unit only when metric and full period agree.
-    for candidate in fused:
-        if (candidate["source_type"] != "table" or candidate["unit_normalized"]
-                or candidate["unit_conflict"] or not candidate["period_end"]):
+
+def narrative_candidates(soup, document_id, doc_period):
+    out = []
+    metric_any = re.compile(r"\b(?:" + "|".join(NARRATIVE_METRICS.values()) + r")\b", re.I)
+    for node, text in prose_nodes(soup):
+        for sentence in re.split(r"(?<=[.;])\s+(?=[A-Z(])", text):
+            for metric, pattern in NARRATIVE_METRICS.items():
+                for mm in re.finditer(rf"\b(?:{pattern})\b", sentence, re.I):
+                    nxt = metric_any.search(sentence, mm.end())
+                    stop = min(nxt.start() if nxt else len(sentence), mm.end() + 160)
+                    window = sentence[mm.end():stop]
+                    amounts = list(MONEY.finditer(window))
+                    if not amounts:
+                        continue
+                    main = [a for a in amounts
+                            if not re.search(r"\bby\s*$", window[:a.start()])
+                            and not re.search(r"\(\s*(?:19|20)\d{2}\s*:?\s*$|\bvs\.?\s*$|\bcompared\s+(?:with|to)\s*$",
+                                              window[:a.start()])]
+                    if not main:
+                        continue
+                    own = period_dates(sentence)
+                    if len({p.end for p in own}) == 1:
+                        period, how = own[0], "sentence_date"
+                    else:
+                        dates = {to_date(*d.groups()) for d in ANY_DATE.finditer(sentence)} - {None}
+                        if len(dates) == 1:
+                            d = dates.pop()
+                            period, how = Period((d, one_year_before(d))), "sentence_date"
+                        else:
+                            period, how = doc_period, "filing_period"
+                    if period is None:
+                        continue
+                    picks = [(main[0], period.end, how)]
+                    for a in amounts:
+                        before = window[:a.start()]
+                        y = re.search(r"\(\s*((?:19|20)\d{2})\s*:?\s*$", before)
+                        if (y and int(y.group(1)) == period.prior.year) or re.search(r"\bvs\.?\s*$", before):
+                            picks.append((a, period.prior, "comparative"))
+                            break
+                    for a, end, how in picks:
+                        raw = a.group(0)
+                        tail = window[a.end():a.end() + 8]
+                        lab = mm.group()
+                        if re.match(r"\s*\)?\s*loss\b", tail, re.I):
+                            lab = "loss " + lab
+                        cur, num, sc = a.group("cur"), a.group("num"), (a.group("sc") or "")
+                        amount = amount_in(f"{cur}{num}{(' ' + sc) if sc else ''}".replace("( ", "("),
+                                           label=lab) or amount_in(f"{cur}{num}", label=lab)
+                        if amount is None:
+                            continue
+                        cand = {
+                            "document_id": document_id, "metric_normalized": metric,
+                            "raw_label": mm.group(), **amount, "period_raw": how,
+                            "period_start": "", "period_end": "", "period_year": "",
+                            "period_type": period_type(metric), "source_type": "narrative",
+                            "source_reference": f"narrative:line{getattr(node, 'sourceline', 0)}",
+                            "evidence_quote": sentence[:300], "period_rule": how, "flags": [],
+                            "_order": (getattr(node, "sourceline", 0) or 0, getattr(node, "sourcepos", 0) or 0),
+                        }
+                        out.append(with_dates(cand, end.isoformat()))
+    return out
+
+
+# ------------------------------------------------------------------------- fusion
+def first_per_key(cands):
+    seen, out = set(), []
+    for c in cands:
+        if not (c["period_end"] and c.get("normalized_value")):
+            out.append(c)  # incomplete: kept for diagnostics only
             continue
-        compatible = [
-            c for c in contexts if c["metric_normalized"] == candidate["metric_normalized"]
-            and c["period_end"] == candidate["period_end"] and c["unit_normalized"]
-            and c["unit_convention"] and same_period(candidate, c)
-        ]
-        units = {(c["unit_normalized"], c["unit_scale"]) for c in compatible}
-        if len(units) == 1:
-            currency, scale = units.pop()
-            candidate["normalized_value"] = str(Decimal(candidate["numeric_value"]) * scale)
-            candidate["unit_normalized"] = currency
-            candidate["unit_raw"] = compatible[0]["unit_raw"]
-            candidate["scale_known"] = True
-            candidate["supporting_references"].extend(c["source_reference"] for c in compatible)
-            candidate["fusion_reasons"].append("unit supplied by matching narrative context")
-
-    # Compare only records with an explicit full reporting date and unit.
-    for index, first in enumerate(fused):
-        if not first["period_end"] or not first["unit_normalized"] or not first["scale_known"]:
+        k = (c["metric_normalized"], c["period_end"])
+        if k in seen:
             continue
-        for second in fused[index + 1:]:
-            if (first["source_type"] == second["source_type"]
-                    or first["metric_normalized"] != second["metric_normalized"]
-                    or not same_period(first, second)):
-                continue
-            if not second["unit_normalized"] or not second["scale_known"]:
-                continue
-            if (first["unit_normalized"] == second["unit_normalized"]
-                    and Decimal(first["normalized_value"]) == Decimal(second["normalized_value"])):
-                for record, other in ((first, second), (second, first)):
-                    if record["fusion_status"] != "conflict":
-                        record["fusion_status"] = "agreement"
-                    record["supporting_references"].append(other["source_reference"])
-                    record["fusion_reasons"].append("same metric, period end, unit and value")
-            else:
-                for record, other in ((first, second), (second, first)):
-                    record["fusion_status"] = "conflict"
-                    record.setdefault("conflicting_references", []).append(other["source_reference"])
-                    record["fusion_reasons"].append("conflicting value or unit for metric and period end")
+        seen.add(k)
+        out.append(c)
+    return out
+
+
+def fuse_candidates(table_full, narratives, contexts_text_unit):
+    fused = copy.deepcopy(table_full)
+    for c in fused:
+        c["fusion_status"] = "single_source"
+    # Unit from narrative: a narrative record with the same metric, period and
+    # number (any scale) fixes the table scale.
+    for c in fused:
+        if c.get("normalized_value") or not c["period_end"]:
+            continue
+        for n in narratives:
+            if n["metric_normalized"] == c["metric_normalized"] and n["period_end"] == c["period_end"]:
+                tol = Decimal(str(max(1.0, _precision(n) / 2)))
+                for scale in (1, 1000, 1_000_000):
+                    if abs(Decimal(c["numeric_value"]) * scale - Decimal(n["normalized_value"])) <= tol:
+                        c["normalized_value"] = str(Decimal(c["numeric_value"]) * scale)
+                        c["unit_normalized"] = n["unit_normalized"]
+                        c["scale_known"] = True
+                        c["flags"].append("unit_from_text")
+                        break
+                if c.get("normalized_value"):
+                    break
+        if not c.get("normalized_value") and contexts_text_unit:
+            cur, scale = contexts_text_unit
+            c["normalized_value"] = str(Decimal(c["numeric_value"]) * scale)
+            c["unit_normalized"] = cur
+            c["scale_known"] = True
+            c["flags"].append("unit_from_text")
+    fused = first_per_key(fused)
+    have = {(c["metric_normalized"], c["period_end"]) for c in fused if c["period_end"] and c.get("normalized_value")}
+    for n in first_per_key(narratives):
+        k = (n["metric_normalized"], n["period_end"])
+        match = [c for c in fused if (c["metric_normalized"], c["period_end"]) == k and c.get("normalized_value")]
+        if not match:
+            if n.get("normalized_value"):
+                nn = copy.deepcopy(n)
+                nn["fusion_status"] = "narrative_fill"
+                fused.append(nn)
+                have.add(k)
+            continue
+        t = match[0]
+        tol = Decimal(str(max(1.0, _precision(n) / 2)))
+        if abs(Decimal(t["normalized_value"]) - Decimal(n["normalized_value"])) <= tol:
+            t["fusion_status"] = "agreement"
+            if "agreed" not in t["flags"]:
+                t["flags"].append("agreed")
+        else:
+            t["fusion_status"] = "conflict"
+            if "conflict" not in t["flags"]:
+                t["flags"].append("conflict")
     return fused
 
 
-def same_period(first, second):
-    if not first["period_end"] or first["period_end"] != second["period_end"]:
-        return False
-    if first["period_type"] == "duration":
-        return bool(first["period_start"] and first["period_start"] == second["period_start"])
-    return True
+def _precision(c) -> float:
+    m = re.search(r"\d[\d,]*(?:\.(\d+))?", c.get("raw_value", ""))
+    try:
+        scale = abs(Decimal(c["normalized_value"]) / Decimal(c["numeric_value"])) if Decimal(c["numeric_value"]) else 1
+    except Exception:
+        scale = 1
+    dec = len(m.group(1)) if m and m.group(1) else 0
+    return float(scale) * 10 ** -dec
+
+
+def narrative_unit_convention(soup):
+    """A filing-wide statement such as 'amounts are presented in £'000'."""
+    text = text_of(soup)
+    m = re.search(r"\b(?:presented|stated|expressed|shown|rounded)\b[^.]{0,60}?\b(?:in|to the nearest)\s+"
+                  r"(£|GBP|€|EUR|\$|USD)\s*(['’]?000s?|thousands?|millions?|m\b)?", text, re.I)
+    if not m:
+        return None
+    sc = (m.group(2) or "").lower()
+    scale = 1000 if "000" in sc or sc.startswith("thousand") else 1_000_000 if sc.startswith(("million", "m")) else 1
+    return CURRENCIES[m.group(1).upper()], scale
+
+
+def strip_private(cands):
+    for c in cands:
+        c.pop("_order", None)
+    return cands
 
 
 def extract(html, document_id):
     soup = visible_document(html)
-    tables = table_candidates(soup, document_id)
-    narratives, contexts = narrative_candidates(soup, document_id)
+    doc_text = text_of(soup)
+    doc_period = main_period(doc_text)
+    table = first_per_key(table_candidates(soup, document_id))
+    table_full = table_candidates(soup, document_id, doc_period, allow_doc_period=True)
+    narratives = narrative_candidates(soup, document_id, doc_period)
+    text_only = first_per_key(sorted(narratives, key=lambda c: c["_order"]))
+    fusion = fuse_candidates(table_full, narratives, narrative_unit_convention(soup))
     return {
-        "document_id": document_id, "table_only": tables,
-        "text_only": narratives, "narrative_context": contexts,
-        "fusion": fuse_candidates(tables, narratives, contexts),
+        "document_id": document_id,
+        "filing_period_end": doc_period.end.isoformat() if doc_period else "",
+        "table_only": strip_private(table), "text_only": strip_private(text_only),
+        "narrative_context": [], "fusion": strip_private(fusion),
     }
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("filing", type=Path, help="HTML/iXBRL filing")
-    parser.add_argument("--output", type=Path, help="Output JSON file (default: stdout)")
-    parser.add_argument("--overwrite", action="store_true", help="Replace an existing output file")
-    args = parser.parse_args()
-    if args.output and args.output.resolve() == args.filing.resolve():
-        parser.error("output must not be the input filing")
-    html = args.filing.read_bytes()
-    result = extract(html, args.filing.stem)
-    output = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
-    if args.output:
-        with args.output.open("w" if args.overwrite else "x", encoding="utf-8") as file:
-            file.write(output)
-    else:
-        print(output, end="")
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("filing", type=Path)
+    args = ap.parse_args()
+    print(json.dumps(extract(args.filing.read_bytes(), args.filing.stem), indent=1, ensure_ascii=False))
 
 
 if __name__ == "__main__":

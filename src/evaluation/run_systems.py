@@ -1,4 +1,23 @@
-"""Run extraction systems against a gold-standard split."""
+"""Run the table-only, text-only and fusion systems on one gold-standard split.
+
+For every filing in the chosen split of ``data/annotations/gold_standard_template.csv``
+the script runs ``src/extract_financial_metrics.py`` and writes:
+
+* ``results/evaluation/<split>/raw/<document_id>.json`` - full extractor output.
+* ``results/evaluation/<split>/predictions_<system>.jsonl`` - complete records
+  only, one per line, using the field names of ``accx.schema.Candidate``.
+* ``results/evaluation/<split>/incomplete_<system>.jsonl`` - candidates that
+  lack a period end date, unit or scale. These are abstentions, not
+  predictions, and are kept only for the error analysis.
+
+A complete record has a metric, a value with known scale, a unit and an ISO
+period end date. The prediction systems never read XBRL tags: the extractor
+removes ``ix:header``/``ix:hidden`` and hidden content before parsing.
+
+Run from the repository root::
+
+    python3 src/evaluation/run_systems.py --split development
+"""
 
 from __future__ import annotations
 
@@ -12,12 +31,10 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "src"))
+sys.path.insert(0, str(REPO_ROOT))
 
 from accx.schema import KNOWN_FLAGS, SCALES, Candidate  # noqa: E402
-import extract_financial_metrics as v0  # noqa: E402
-import extract_financial_metrics_v1 as v1  # noqa: E402
-
-EXTRACTORS = {"v0": v0.extract, "v1": v1.extract}
+import extract_financial_metrics as extractor  # noqa: E402
 
 GOLD_CSV = REPO_ROOT / "data" / "annotations" / "gold_standard_template.csv"
 FILINGS_DIR = REPO_ROOT / "data" / "annotations" / "Gold Standard Sample"
@@ -89,12 +106,10 @@ def to_record(rec: dict, system: str) -> tuple[dict, bool, str]:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--split", choices=["test", "development"], default="test")
-    ap.add_argument("--version", choices=sorted(EXTRACTORS), default="v1")
     args = ap.parse_args(argv)
-    extract = EXTRACTORS[args.version]
 
     docs = split_documents(args.split)
-    out_dir = OUT_ROOT / args.split / args.version
+    out_dir = OUT_ROOT / args.split
     (out_dir / "raw").mkdir(parents=True, exist_ok=True)
     complete = {s: [] for s in SYSTEMS}
     incomplete = {s: [] for s in SYSTEMS}
@@ -104,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
     for doc in docs:
         path = FILINGS_DIR / f"{doc}.html"
         try:
-            result = extract(path.read_bytes(), doc)
+            result = extractor.extract(path.read_bytes(), doc)
         except Exception as exc:  # a failed parse yields no records (counts against recall)
             failures.append(f"{doc}: {type(exc).__name__}: {exc}")
             continue
@@ -122,11 +137,11 @@ def main(argv: list[str] | None = None) -> int:
                 for r in rows:
                     fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     manifest = {
-        "split": args.split, "version": args.version, "documents": len(docs), "extraction_failures": failures,
+        "split": args.split, "documents": len(docs), "extraction_failures": failures,
         "candidate_counts": {s: dict(reasons[s]) for s in SYSTEMS},
     }
     (out_dir / "run_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    print(f"{args.split} {args.version}: {len(docs)} filings, {len(failures)} extraction failures")
+    print(f"{args.split}: {len(docs)} filings, {len(failures)} extraction failures")
     for s in SYSTEMS:
         print(f"  {s:6s} complete={len(complete[s]):4d} incomplete={len(incomplete[s]):4d}  {dict(reasons[s])}")
     return 0
