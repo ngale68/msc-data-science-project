@@ -1,22 +1,5 @@
 """Run the table-only, text-only and fusion systems on one gold-standard split.
 
-For every filing in the chosen split of ``data/annotations/gold_standard_template.csv``
-the script runs ``src/extract_financial_metrics.py`` and writes:
-
-* ``results/evaluation/<split>/raw/<document_id>.json`` - full extractor output.
-* ``results/evaluation/<split>/predictions_<system>.jsonl`` - complete records
-  only, one per line, using the field names of ``accx.schema.Candidate``.
-* ``results/evaluation/<split>/incomplete_<system>.jsonl`` - candidates that
-  lack a period end date, unit or scale. These are abstentions, not
-  predictions, and are kept only for the error analysis.
-
-A complete record has a metric, a value with known scale, a unit and an ISO
-period end date. The prediction systems never read XBRL tags: the extractor
-removes ``ix:header``/``ix:hidden`` and hidden content before parsing.
-
-Run from the repository root::
-
-    python3 src/evaluation/run_systems.py --split development
 """
 
 from __future__ import annotations

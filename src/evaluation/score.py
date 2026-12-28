@@ -1,32 +1,5 @@
 """Score system predictions against the gold standard (complete-record evaluation).
 
-Matching rules (fixed before any results were inspected)
---------------------------------------------------------
-1. Gold records are rows with ``annotation_status == present`` in the chosen
-   split. ``not_found``, ``not_disclosed_exempt`` and ``not_applicable_charity``
-   rows contribute no gold records; any prediction for that document and metric
-   is a false positive (reported separately as ``fp_on_non_present_status``).
-2. A prediction is a complete record: metric, value, unit and ISO period end.
-   Incomplete candidates are abstentions. They are not scored as false
-   positives but are used for the field-level diagnostics.
-3. Identical predictions (same document, metric, period end, unit and value)
-   are collapsed, because the gold standard also consolidates repeated
-   evidence into one record.
-4. A prediction matches a gold record when the document, metric, period end
-   and unit are equal and the values agree within half the precision to which
-   the predicted figure was stated (``accx.schema.stated_precision``). Example:
-   "1,234" in £'000 matches 1,234,000 +/- 500. Signs must agree.
-5. Matching is one-to-one. Each gold record can be matched once; other
-   predictions with the same key are false positives.
-6. Precision = TP/(TP+FP), recall = TP/(TP+FN), F1 = harmonic mean.
-   Micro scores pool all records; macro-F1 averages the four metric F1s.
-7. Uncertainty: document-level bootstrap (resample filings with replacement),
-   10,000 repetitions, 95% percentile intervals, seed from configs/project.yml.
-   Paired differences between systems use the same resampled documents.
-
-Run from the repository root::
-
-    python3 src/evaluation/score.py --split test
 """
 
 from __future__ import annotations

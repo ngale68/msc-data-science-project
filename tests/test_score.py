@@ -1,4 +1,5 @@
 """Unit tests for the complete-record scorer (src/evaluation/score.py)."""
+
 import sys
 import unittest
 from pathlib import Path

@@ -1,7 +1,5 @@
 """Checks on the gold labels, the code freeze and the submitted results.
 
-These tests read the project data and rerun the extraction system in memory
-(nothing is written to results/). They take about ten seconds.
 """
 import csv
 import hashlib
