@@ -1,0 +1,4002 @@
+<?xml version="1.0"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20" xmlns:ixt2="http://www.xbrl.org/inlineXBRL/transformation/2011-07-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:uk-aurep="http://xbrl.frc.org.uk/reports/2023-01-01/aurep" xmlns:uk-cd-pres="http://xbrl.frc.org.uk/cd/2023-01-01/business" xmlns:uk-countries="http://xbrl.frc.org.uk/cd/2023-01-01/countries" xmlns:uk-direp="http://xbrl.frc.org.uk/reports/2023-01-01/direp" xmlns:uk-gaap-pt="http://xbrl.frc.org.uk/fr/2023-01-01/core" xmlns:uk-gaap-ptx="http://xbrl.frc.org.uk/dpl/2023-01-01" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<head>
+<meta content="application/xhtml+xml; charset=UTF-8" http-equiv="Content-Type"></meta>
+<title>Peck&apos;s Group Ltd xbrl</title>
+<style type="text/css">
+td
+{
+text-align: right
+}
+td.rowname
+{
+text-align: left
+}
+td.rownamen
+{
+text-align: right
+}
+td.subtotal
+{
+border-top: thin solid black
+}
+td.total
+{
+border-bottom-style: double
+}
+</style>
+</head>
+<body xml:lang="en">
+<div style="display:none">
+<ix:header>
+<ix:hidden>
+<ix:nonNumeric contextRef="previous" name="uk-cd-pres:StartDateForPeriodCoveredByReport">2025-02-01</ix:nonNumeric>
+<ix:nonNumeric contextRef="current" name="uk-cd-pres:EndDateForPeriodCoveredByReport">2026-01-31</ix:nonNumeric>
+<ix:nonNumeric contextRef="current" name="uk-cd-pres:BalanceSheetDate">2026-01-31</ix:nonNumeric>
+<ix:nonNumeric contextRef="during" format="ixt2:nocontent" name="uk-cd-pres:EntityTradingStatus">Trading</ix:nonNumeric>
+<ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityDormantTruefalse">false</ix:nonNumeric>
+<ix:nonNumeric contextRef="FRS102during" format="ixt2:nocontent" name="uk-cd-pres:AccountingStandardsApplied">The accounts were prepared in accordance with frs102</ix:nonNumeric>
+<ix:nonNumeric contextRef="AuditExemptWithAccountantsReportduring" format="ixt2:nocontent" name="uk-cd-pres:AccountsStatusAuditedOrUnaudited">With an accountants report</ix:nonNumeric>
+<ix:nonNumeric contextRef="FullAccountsduring" format="ixt2:nocontent" name="uk-cd-pres:AccountsType">AbridgedAccounts</ix:nonNumeric>
+<ix:nonNumeric contextRef="PrivateLimitedCompanyLtdduring" format="ixt2:nocontent" name="uk-cd-pres:LegalFormEntity">This company is a private limited company</ix:nonNumeric>
+</ix:hidden>
+<ix:references>
+<link:schemaRef xlink:href="https://xbrl.frc.org.uk/FRS-102/2023-01-01/FRS-102-2023-01-01.xsd" xlink:type="simple"></link:schemaRef>
+</ix:references>
+<ix:resources>
+<xbrli:context id="current">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="previous">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="previous2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2024-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="during2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllEntityOfficersduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:AllEntityOfficers</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllEntityOfficersduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:AllEntityOfficers</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CompanySecretaryduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:CompanySecretary1</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CompanySecretaryDirectorduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:CompanySecretaryDirector1</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CompanySecretaryDirectorcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:CompanySecretaryDirector1</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Director1during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:Director1</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Director1current">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:Director1</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Director9during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:Director9</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Director9current">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityOfficersDimension">uk-cd-pres:Director9</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllOrdinarySharescurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllOrdinaryShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllPreferenceSharescurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllPreferenceShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllOrdinarySharesprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllOrdinaryShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllPreferenceSharesprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllPreferenceShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllOrdinarySharesduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllOrdinaryShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllPreferenceSharesduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllPreferenceShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllOrdinarySharesduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllOrdinaryShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AllPreferenceSharesduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityShareClassesDimension">uk-cd-pres:AllPreferenceShares</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="RegisteredOfficeduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:EntityContactTypeDimension">uk-cd-pres:RegisteredOffice</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="EntityAccountantsOrAuditorscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:ThirdPartyAgentTypeDimension">uk-cd-pres:EntityAccountantsOrAuditors</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="EntityAccountantsOrAuditorsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:ThirdPartyAgentTypeDimension">uk-cd-pres:EntityAccountantsOrAuditors</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="EntityAccountantsOrAuditorsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:ThirdPartyAgentTypeDimension">uk-cd-pres:EntityAccountantsOrAuditors</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="EntityBankersduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:ThirdPartyAgentTypeDimension">uk-cd-pres:EntityBankers</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="EntityLawyersOrLegalAdvisersduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:ThirdPartyAgentTypeDimension">uk-cd-pres:EntityLawyersOrLegalAdvisers</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="UnitedKingdomduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:UnitedKingdom</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Europeduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:Europe</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="NorthAmericaduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:NorthAmerica</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherCountriesRegionsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:OtherCountriesRegions</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="UnitedKingdomduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:UnitedKingdom</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Europeduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:Europe</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="NorthAmericaduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:NorthAmerica</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherCountriesRegionsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:GeographicSegmentsDimension">uk-countries:OtherCountriesRegions</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OwnedOrFreeholdTangibleFixedAssetsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:TangibleFixedAssetOwnershipDimension">uk-gaap-pt:OwnedOrFreeholdTangibleFixedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedTangibleFixedAssetsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:TangibleFixedAssetOwnershipDimension">uk-gaap-pt:LeasedTangibleFixedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OwnedOrFreeholdTangibleFixedAssetsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:TangibleFixedAssetOwnershipDimension">uk-gaap-pt:OwnedOrFreeholdTangibleFixedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedTangibleFixedAssetsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:TangibleFixedAssetOwnershipDimension">uk-gaap-pt:LeasedTangibleFixedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OwnedAssetsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:OwnershipAssetsDimension">uk-gaap-pt:OwnedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:OwnershipAssetsDimension">uk-gaap-pt:LeasedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OwnedAssetsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:OwnershipAssetsDimension">uk-gaap-pt:OwnedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:OwnershipAssetsDimension">uk-gaap-pt:LeasedAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsHeldAsLesseecurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PPEOwnershipDimension">uk-gaap-pt:LeasedAssetsHeldAsLessee</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsHeldAsLesseeprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PPEOwnershipDimension">uk-gaap-pt:LeasedAssetsHeldAsLessee</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsHeldAsLesseeduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PPEOwnershipDimension">uk-gaap-pt:LeasedAssetsHeldAsLessee</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LeasedAssetsHeldAsLesseeduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PPEOwnershipDimension">uk-gaap-pt:LeasedAssetsHeldAsLessee</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="NetGoodwillprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:NetGoodwill</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="IntellectualPropertyprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:RecipesFormulaeModelsDesignsPrototypes</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PatentsCopyrightsTrademarksSimilarprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:CopyrightsPatentsTrademarksServiceOperatingRights</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherIntangibleFixedAssetsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:OtherResidualIntangibleAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="NetGoodwillduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:NetGoodwill</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="IntellectualPropertyduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:RecipesFormulaeModelsDesignsPrototypes</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PatentsCopyrightsTrademarksSimilarduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:CopyrightsPatentsTrademarksServiceOperatingRights</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherIntangibleFixedAssetsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:OtherResidualIntangibleAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="NetGoodwillcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:NetGoodwill</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="IntellectualPropertycurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:RecipesFormulaeModelsDesignsPrototypes</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PatentsCopyrightsTrademarksSimilarcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:CopyrightsPatentsTrademarksServiceOperatingRights</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherIntangibleFixedAssetscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:IntangibleAssetClassesDimension">uk-gaap-pt:OtherResidualIntangibleAssets</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Buildingsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:Buildings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Landduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:Land</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LandBuildingsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:LandBuildings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PlantMachineryprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:PlantMachinery</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FurnitureFittingsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:FurnitureFittings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FixturesFittingsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:FurnitureFittings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OfficeEquipmentprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:OfficeEquipment</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Vehiclesprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:Vehicles</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LandBuildingsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:LandBuildings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PlantMachineryduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:PlantMachinery</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FurnitureFittingsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:FurnitureFittings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FixturesFittingsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:FurnitureFittings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OfficeEquipmentduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:OfficeEquipment</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Vehiclesduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:Vehicles</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="LandBuildingscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:LandBuildings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PlantMachinerycurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:PlantMachinery</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FixturesFittingscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:FurnitureFittings</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OfficeEquipmentcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:OfficeEquipment</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Vehiclescurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:PropertyPlantEquipmentClassesDimension">uk-gaap-pt:Vehicles</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AdministrativeExpensesduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:AdministrativeExpenses</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AdministrativeExpensesduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:AdministrativeExpenses</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CostSalesduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:CostSales</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CostSalesduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:CostSales</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="DistributionCostsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:DistributionCosts</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="DistributionCostsduring2">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-ptx:ExpenseTypeDimension">uk-gaap-ptx:DistributionCosts</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2024-02-01</xbrli:startDate>
+<xbrli:endDate>2025-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentsListedExchangeTradedcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:ListedExchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentsListedExchangeTradedprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:ListedExchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Non-currentFinancialInstrumentsListedExchangeTradedcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:Non-currentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:ListedExchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Non-currentFinancialInstrumentsListedExchangeTradedprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:Non-currentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:ListedExchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentsUnlistedNon-exchangeTradedcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:UnlistedNon-exchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentsUnlistedNon-exchangeTradedprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:UnlistedNon-exchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Non-currentFinancialInstrumentsUnlistedNon-exchangeTradedcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:Non-currentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:UnlistedNon-exchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="Non-currentFinancialInstrumentsUnlistedNon-exchangeTradedprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:Non-currentFinancialInstruments</xbrldi:explicitMember>
+<xbrldi:explicitMember dimension="uk-gaap-pt:Listed-unlistedDimension">uk-gaap-pt:UnlistedNon-exchangeTraded</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="CurrentFinancialInstrumentsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:FinancialInstrumentCurrentNon-currentDimension">uk-gaap-pt:CurrentFinancialInstruments</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="WithinOneYearcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:WithinOneYear</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="BetweenOneTwoYearscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:BetweenOneTwoYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="BetweenTwoFiveYearscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:BetweenTwoFiveYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="MoreThanFiveYearscurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:MoreThanFiveYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AfterOneYearcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:AfterOneYear</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="WithinOneYearprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:WithinOneYear</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="BetweenOneTwoYearsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:BetweenOneTwoYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="BetweenTwoFiveYearsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:BetweenTwoFiveYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="MoreThanFiveYearsprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:MoreThanFiveYears</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AfterOneYearprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:MaturitiesOrExpirationPeriodsDimension">uk-gaap-pt:AfterOneYear</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="ShareCapitalcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:ShareCapital</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="SharePremiumcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:SharePremium</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="RetainedEarningsAccumulatedLossescurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:RetainedEarningsAccumulatedLosses</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="RevaluationReservecurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:RevaluationReserve</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherReservesSubtotalcurrent">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:OtherReservesSubtotal</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2026-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="ShareCapitalprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:ShareCapital</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="SharePremiumprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:SharePremium</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="RetainedEarningsAccumulatedLossesprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:RetainedEarningsAccumulatedLosses</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="RevaluationReserveprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:RevaluationReserve</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="OtherReservesSubtotalprevious">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-gaap-pt:EquityClassesDimension">uk-gaap-pt:OtherReservesSubtotal</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:instant>2025-01-31</xbrli:instant>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="note23during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:typedMember dimension="uk-gaap-pt:X-EventAfterReportingDateGroupingDimension"><uk-gaap-pt:XEventAfterReportingDateGroupingDimension.domain>1</uk-gaap-pt:XEventAfterReportingDateGroupingDimension.domain></xbrldi:typedMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="note20during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:typedMember dimension="uk-gaap-pt:X-ParentEntityOrControllingPartyUltimateControllingPartyGroupingDimension"><uk-gaap-pt:ParentEntityOrControllingPartyAndUltimateControllingPartyGroupingDimension.domain>2</uk-gaap-pt:ParentEntityOrControllingPartyAndUltimateControllingPartyGroupingDimension.domain></xbrldi:typedMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FRS102during">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:AccountingStandardsDimension">uk-cd-pres:FRS102</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="AuditExemptWithAccountantsReportduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:AccountsStatusDimension">uk-cd-pres:AuditExemptWithAccountantsReport</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="FullAccountsduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:AccountsTypeDimension">uk-cd-pres:FullAccounts</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:context id="PrivateLimitedCompanyLtdduring">
+<xbrli:entity>
+<xbrli:identifier scheme="http://www.companieshouse.gov.uk/">11815107</xbrli:identifier>
+<xbrli:segment>
+<xbrldi:explicitMember dimension="uk-cd-pres:LegalFormEntityDimension">uk-cd-pres:PrivateLimitedCompanyLtd</xbrldi:explicitMember>
+</xbrli:segment>
+</xbrli:entity>
+<xbrli:period>
+<xbrli:startDate>2025-02-01</xbrli:startDate>
+<xbrli:endDate>2026-01-31</xbrli:endDate>
+</xbrli:period>
+</xbrli:context>
+<xbrli:unit id="GBP">
+<xbrli:measure>iso4217:GBP</xbrli:measure>
+</xbrli:unit>
+<xbrli:unit id="Pure">
+<xbrli:measure>xbrli:pure</xbrli:measure>
+</xbrli:unit>
+</ix:resources>
+</ix:header>
+</div>
+<table style="page-break-after:always" width="604">
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:22px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Company Registration Number</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname"><ix:nonNumeric contextRef="during" name="uk-cd-pres:UKCompaniesHouseRegisteredNumber">11815107</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Report of the Directors and</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Unaudited Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Period of accounts</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Start date 01/02/2025</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">End date 31/01/2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 1</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="616">
+<tr style="height:53px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:18px">
+<td class="rowname" colspan="4">Contents of the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page</td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Company Information</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">3</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Report of the Directors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">4</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Report of the Accountants</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">5</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Profit and Loss Account</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">6</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Balance Sheet</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">7 - 8</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">9 - 13</td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 2</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="602">
+<tr style="height:46px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:18px">
+<td class="rowname" colspan="2">Company Information</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname">Directors</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="Director1during" name="uk-cd-pres:NameEntityOfficer">Mrs C Peck</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Registered office</td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="RegisteredOfficeduring" name="uk-cd-pres:AddressLine1">24 Downsview</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="RegisteredOfficeduring" name="uk-cd-pres:AddressLine2">Chatham</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="RegisteredOfficeduring" name="uk-cd-pres:AddressLine3">Kent</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">ME5 0AP</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="3">Company Registration Number</td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="during" name="uk-cd-pres:UKCompaniesHouseRegisteredNumber">11815107</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Accountants</td>
+<td></td>
+<td class="rowname">Name</td>
+<td class="rowname"><ix:nonNumeric contextRef="during" name="uk-cd-pres:NameEntityAccountants">B R Pusser &amp; Co Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Address</td>
+<td class="rowname">24 Downsview</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Chatham</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Kent</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">ME5 0AP</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 3</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="610">
+<tr style="height:46px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:18px">
+<td class="rowname" colspan="2">Directors Report</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:43px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">The directors present their report with the financial statements of the company for the</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">period ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Principal activities</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="7">The principal activity of the company in the period under review was</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:DescriptionPrincipalActivities">Building refurbisment</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Directors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">The director(s) shown below have held office during the whole of the period</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname"><ix:nonNumeric contextRef="Director1during" name="uk-cd-pres:NameEntityOfficer">Mrs C Peck</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="6">The director(s) shown below resigned during the period</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname"><ix:nonNumeric contextRef="Director9during" name="uk-cd-pres:NameEntityOfficer">S Peck</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">on</td>
+<td><ix:nonNumeric contextRef="Director9current" name="uk-direp:DateRelinquishedPosition">2025-10-31</ix:nonNumeric></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">Company policy on the employment of disabled persons</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8"><ix:nonNumeric contextRef="during" name="uk-direp:EmploymentDisabledPersonsPolicy">It is the companys policy to give employment to disabled persons wherever practicable.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Small Company Provisions</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">These accounts have been prepared in accordance with the provisions applicable to </td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">companies subject to the small companies regime.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">This report was approved by the board of directors on</td>
+<td><ix:nonNumeric contextRef="current" name="uk-direp:DateSigningDirectorsReport">2026-09-11</ix:nonNumeric></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">and signed on behalf of the board by</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Name</td>
+<td class="rowname">Mrs C Peck</td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="Director1during" name="uk-direp:DirectorSigningDirectorsReport"></ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Status</td>
+<td class="rowname">Director</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 4</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="700">
+<tr style="height:54px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:18px">
+<td class="rowname" colspan="3">Accountants&apos; Report</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:33px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:14px">
+<td class="rowname" colspan="4">Independent accountants&apos; report</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="80"><ix:nonNumeric contextRef="during" name="uk-aurep:StatementOnScopeAuditReport">Report to the directors on the preparation of the unaudited statutory accounts of the company for theperiod ended 31 January 2026. In order to assist you to fulfil your duties under the Companies Act 2006, we  have prepared for your approval the accounts of the company for the period ended 31 January 2026 as set out on pages 3 to 15 which comprise of Profit and Loss Account, the Balance Sheet and the related notes from the companys accounting records and from information and explanations you have given us. This report is made solely to the Board of Directors of the company, as a body, in accordance with the terms of our engagement.  Our work has been undertaken solely to prepare for your approval the</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">accounts of the company and state those matters that we have agreed to state to the Board of Directors</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">of the company, as a body, in this report. To the fullest extent permitted by law, we do not accept or</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">assume responsibility to anyone other than the company and its Board of Directors as a body for our</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">work or for this report.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">It is your duty to ensure the company has kept adequate accounting records and to prepare statutory</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">accounts that give a true and fair view of the assets, liabilities, financial position and profit/(loss) of</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">the company. You consider the company is exempt from the statutory audit requirement for the</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">period.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">We have not been instructed to carry out an audit of the financial statements. For this reason, we</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">have not verified the accuracy or completeness of the accounting records or information and</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">explanations you have given to us and we do not, therefore, express any opinion on the financial</td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">statements.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:NameEntityAccountants">B R Pusser &amp; Co Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2"><ix:nonNumeric contextRef="during" name="uk-aurep:NameOrLocationOfficePerformingAudit">24 Downsview</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Chatham</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Kent</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">ME5 0AP</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname">Date</td>
+<td><ix:nonNumeric contextRef="current" name="uk-aurep:DateAuditorsReport">2026-09-11</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 5</td>
+<td></td>
+<td></td>
+</tr>
+</table>
+<table style="page-break-after:always" width="623">
+<tr style="height:48px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:18px">
+<td class="rowname" colspan="3">Profit and Loss Account</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:56px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Notes</td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname">Turnover</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">2 </td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TurnoverRevenue" unitRef="GBP">2,172,619</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TurnoverRevenue" unitRef="GBP">2,099,683</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Cost of sales</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CostSales" unitRef="GBP">1,611,591</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CostSales" unitRef="GBP">1,602,942</ix:nonFraction></td>
+</tr>
+<tr style="height:10px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Gross Profit/(Loss)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:GrossProfitLoss" unitRef="GBP">561,028</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:GrossProfitLoss" unitRef="GBP">496,741</ix:nonFraction></td>
+</tr>
+<tr style="height:10px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Administrative expenses</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AdministrativeExpenses" unitRef="GBP">68,458</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AdministrativeExpenses" unitRef="GBP">110,662</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Operating costs</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">68,458</td>
+<td class="rownamen">110,662</td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:5px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Operating Profit/(Loss)</td>
+<td></td>
+<td></td>
+<td class="rowname">3 </td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:OperatingProfitLoss" unitRef="GBP">492,570</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:OperatingProfitLoss" unitRef="GBP">386,079</ix:nonFraction></td>
+</tr>
+<tr style="height:5px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">Profit/(Loss) on ordinary activities before taxation</td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:ProfitLossOnOrdinaryActivitiesBeforeTax" unitRef="GBP">492,570</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:ProfitLossOnOrdinaryActivitiesBeforeTax" unitRef="GBP">386,079</ix:nonFraction></td>
+</tr>
+<tr style="height:5px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Tax on profit on ordinary activities</td>
+<td></td>
+<td class="rowname">6 </td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TaxTaxCreditOnProfitOrLossOnOrdinaryActivities" unitRef="GBP">122,143</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TaxTaxCreditOnProfitOrLossOnOrdinaryActivities" unitRef="GBP">96,520</ix:nonFraction></td>
+</tr>
+<tr style="height:3px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">Profit/(Loss) for the financial period after taxation</td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:ProfitLossOnOrdinaryActivitiesAfterTax" unitRef="GBP">370,427</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:ProfitLossOnOrdinaryActivitiesAfterTax" unitRef="GBP">289,559</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="8">There were no recognised gains or losses other than the profit/(loss) shown attributable to the</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">shareholders for the period ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">The notes form part of these financial statements</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 6</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="635">
+<tr style="height:51px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">Balance Sheet</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:37px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Company registration number 11815107</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Notes</td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Current assets</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Debtors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">9 </td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Debtors" unitRef="GBP">266,899</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Debtors" unitRef="GBP">543,230</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Cash at bank and in hand</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CashBankOnHand" unitRef="GBP">647,983</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CashBankOnHand" unitRef="GBP">44,042</ix:nonFraction></td>
+</tr>
+<tr style="height:5px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Total current assets/(liabilities)</td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CurrentAssets" unitRef="GBP">914,882</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CurrentAssets" unitRef="GBP">587,272</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Creditors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Creditors - amounts falling</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">due within one year</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">10 </td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">195,213</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">202,480</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Net current assets</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NetCurrentAssetsLiabilities" unitRef="GBP">719,669</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NetCurrentAssetsLiabilities" unitRef="GBP">384,792</ix:nonFraction></td>
+</tr>
+<tr style="height:6px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Total assets less current liabilities</td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalAssetsLessCurrentLiabilities" unitRef="GBP">719,669</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalAssetsLessCurrentLiabilities" unitRef="GBP">384,792</ix:nonFraction></td>
+</tr>
+<tr style="height:5px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Creditors - amounts falling</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">due after more than one year</td>
+<td></td>
+<td></td>
+<td class="rowname">11 </td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">5,382</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">10,382</ix:nonFraction></td>
+</tr>
+<tr style="height:7px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Long term creditors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">5,382</td>
+<td class="rownamen">10,382</td>
+</tr>
+<tr style="height:6px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Net assets/(liabilities)</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NetAssetsLiabilities" unitRef="GBP">714,287</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NetAssetsLiabilities" unitRef="GBP">374,410</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Capital and reserves</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Called up share capital</td>
+<td></td>
+<td></td>
+<td class="rowname">13 </td>
+<td class="rownamen"><ix:nonFraction contextRef="ShareCapitalcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">1</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="ShareCapitalprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">1</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Profit and loss account</td>
+<td></td>
+<td></td>
+<td class="rowname">14 </td>
+<td class="rownamen"><ix:nonFraction contextRef="RetainedEarningsAccumulatedLossescurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">714,286</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="RetainedEarningsAccumulatedLossesprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">374,409</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Total shareholders funds</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">714,287</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">374,410</ix:nonFraction></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 7</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="655">
+<tr style="height:52px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px"><td>&#160;</td></tr>
+<tr style="height:18px">
+<td class="rowname" colspan="2">Balance Sheet</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:53px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-direp:StatementThatAccountsHaveBeenPreparedInAccordanceWithProvisionsSmallCompaniesRegime">These accounts have been prepared in accordance with the provisions applicable to companies subject to the small companies regime.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-direp:StatementThatCompanyEntitledToExemptionFromAuditUnderSection477CompaniesAct2006RelatingToSmallCompanies">For the year ending 31 January 2026 the company was entitled to exemption under section 477 of the Companies Act 2006 relating to small companies.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-direp:StatementThatMembersHaveNotRequiredCompanyToObtainAnAudit">The members have not required the company to obtain an audit in accordance with section 476 of the Companies Act 2006.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-direp:StatementThatDirectorsAcknowledgeTheirResponsibilitiesUnderCompaniesAct">The directors acknowledge their responsibilities for complying with the requirements of the Act with respect to accounting records and the preparation of accounts.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="7">The financial statements were approved by the Board of Directors on </td>
+<td><ix:nonNumeric contextRef="current" name="uk-gaap-pt:DateAuthorisationFinancialStatementsForIssue">2026-09-11</ix:nonNumeric></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">SIGNED ON BEHALF OF THE BOARD BY</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname">Name</td>
+<td class="rowname">Mrs C Peck</td>
+<td></td>
+<td></td>
+<td class="rowname"><ix:nonNumeric contextRef="Director1during" name="uk-gaap-pt:DirectorSigningFinancialStatements"></ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">The notes form part of these financial statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">Average number of employees during period</td>
+<td class="rowname"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AverageNumberEmployeesDuringPeriod" unitRef="GBP">5</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 8</td>
+<td></td>
+</tr>
+</table>
+<table style="page-break-after:always" width="700">
+<tr style="height:60px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:20px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:38px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">1. Accounting policies</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Basis of preparation</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-gaap-pt:GeneralDescriptionBasisMeasurementUsedInPreparingFinancialStatements">The financial statements have been prepared under the historical cost convention and in accordance with the small companies regime.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Turnover</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-gaap-pt:TurnoverRevenueFree-textComment">The turnover shown in the profit and loss account represents revenue earned during the period, exclusive of VAT.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Tangible fixed assets  Depreciation</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="16"><ix:nonNumeric contextRef="during" name="uk-gaap-pt:DescriptionMeasurementBasisForPropertyPlantEquipment">Depreciation is provided, after taking account of any grants receivable, at the following annual rates in order to write off each asset over its estimated useful life.</ix:nonNumeric></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 9</td>
+<td></td>
+</tr>
+</table>
+<table style="page-break-after:always" width="679">
+<tr style="height:15px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">2. Turnover</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">United Kingdom</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">2,172,619</td>
+<td class="rownamen">2,099,683</td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_______</td>
+<td>_______</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TurnoverRevenue" unitRef="GBP">2,172,619</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TurnoverRevenue" unitRef="GBP">2,099,683</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">3. Operating profit/(loss)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">Profit before tax as stated after charging the following</td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Accountants and audit fees</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">20,000</td>
+<td class="rownamen">20,000</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">4. Directors&apos; remuneration</td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Directors remuneration</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-direp:SalariesFeesDirectors" unitRef="GBP">12,000</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-direp:SalariesFeesDirectors" unitRef="GBP">12,000</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Value of directors pension contributions</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_____</td>
+<td>_____</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">12,000</td>
+<td class="rownamen">12,000</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">The number of Directors accruing pension benefits was</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">5. Employees</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Wages and salaries</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:WagesSalaries" unitRef="GBP">62,394</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:WagesSalaries" unitRef="GBP">65,289</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Pension costs</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PensionOtherPost-employmentBenefitCostsOtherPensionCosts" unitRef="GBP">1,060</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PensionOtherPost-employmentBenefitCostsOtherPensionCosts" unitRef="GBP">1,922</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_____</td>
+<td>_____</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Total staff costs</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:StaffCostsEmployeeBenefitsExpense" unitRef="GBP">63,454</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:StaffCostsEmployeeBenefitsExpense" unitRef="GBP">67,211</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">6. Taxation</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">The tax charge on the profit on ordinary activities</td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">for the period was as follows</td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">UK Corporation Tax net of reliefs</td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalCurrentTaxExpenseCredit" unitRef="GBP">122,143</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalCurrentTaxExpenseCredit" unitRef="GBP">96,520</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>_____</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="4">Tax on profit on ordinary activities</td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TaxTaxCreditOnProfitOrLossOnOrdinaryActivities" unitRef="GBP">122,143</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TaxTaxCreditOnProfitOrLossOnOrdinaryActivities" unitRef="GBP">96,520</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">7. Dividends</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">Dividend on ordinary shares paid in period</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:DividendsPaidOnShares" unitRef="GBP">30,550</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:DividendsPaidOnShares" unitRef="GBP">96,895</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 10</td>
+<td></td>
+</tr>
+</table>
+<table style="page-break-after:always" width="619">
+<tr style="height:15px">
+<td class="rowname" colspan="3">Peck&apos;s Group Ltd</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">8. Tangible fixed assets</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td>Plant and</td>
+<td></td>
+<td></td>
+<td>Motor</td>
+<td>Total</td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td>machinery</td>
+<td></td>
+<td></td>
+<td>vehicles</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Cost</td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">At 1 February 2025</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachineryprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">5,925</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclesprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">14,483</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">20,408</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Additions</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclesduring" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalAdditionsIncludingFromBusinessCombinationsPropertyPlantEquipment" unitRef="GBP">8,506</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TotalAdditionsIncludingFromBusinessCombinationsPropertyPlantEquipment" unitRef="GBP">8,506</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td>____</td>
+<td></td>
+<td></td>
+<td>_____</td>
+<td>_____</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">At 31 January 2026</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachinerycurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">5,925</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclescurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">22,989</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipmentGrossCost" unitRef="GBP">28,914</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Depreciation</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">At 1 February 2025</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachineryprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">5,925</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclesprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">14,483</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">20,408</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Charge for year</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclesduring" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:IncreaseDecreaseInDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">8,506</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:IncreaseDecreaseInDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">8,506</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td>____</td>
+<td></td>
+<td></td>
+<td>_____</td>
+<td>_____</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">At 31 January 2026</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachinerycurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">5,925</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclescurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">22,989</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:AccumulatedDepreciationImpairmentPropertyPlantEquipment" unitRef="GBP">28,914</ix:nonFraction></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Net book value</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">At 31 January 2026</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachinerycurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclescurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="2">At 31 January 2025</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="PlantMachineryprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="Vehiclesprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:PropertyPlantEquipment" unitRef="GBP">0</ix:nonFraction></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Page 11</td>
+</tr>
+</table>
+<table style="page-break-after:always" width="676">
+<tr style="height:37px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:14px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:14px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">9. Debtors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Trade debtors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TradeDebtorsTradeReceivables" unitRef="GBP">1,744</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TradeDebtorsTradeReceivables" unitRef="GBP">48,230</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Other debtors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:OtherDebtors" unitRef="GBP">265,155</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:OtherDebtors" unitRef="GBP">495,000</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="current" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Debtors" unitRef="GBP">266,899</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="previous" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Debtors" unitRef="GBP">543,230</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">10. Creditors amounts falling due within one year</td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Trade creditors</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TradeCreditorsTradePayables" unitRef="GBP">73,070</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:TradeCreditorsTradePayables" unitRef="GBP">105,585</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Corporation tax</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CorporationTaxPayable" unitRef="GBP">122,143</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:CorporationTaxPayable" unitRef="GBP">96,895</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td>______</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">195,213</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="WithinOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">202,480</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="6">11. Creditors amounts falling due after more than one year</td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Bank loans</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:BankBorrowingsOverdrafts" unitRef="GBP">5,382</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:BankBorrowingsOverdrafts" unitRef="GBP">10,382</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:9px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>____</td>
+<td>_____</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearcurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">5,382</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="AfterOneYearprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Creditors" unitRef="GBP">10,382</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 12</td>
+<td></td>
+</tr>
+</table>
+<table width="598">
+<tr style="height:15px">
+<td class="rowname" colspan="3"><ix:nonNumeric contextRef="during" name="uk-cd-pres:EntityCurrentLegalOrRegisteredName">Peck&apos;s Group Ltd</ix:nonNumeric></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">Notes to the Financial Statements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:15px">
+<td class="rowname" colspan="4">for the Period Ended 31 January 2026</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">12. Borrowings</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">The following loans are included within creditors</td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:3px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_</td>
+<td>_</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">13. Share capital</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2026 </td>
+<td class="rownamen">2,025</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Authorised type</td>
+<td></td>
+<td></td>
+<td class="rowname">Par value</td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Ordinary</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">1</td>
+<td></td>
+<td class="rownamen">1</td>
+<td class="rownamen">1</td>
+</tr>
+<tr style="height:3px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_</td>
+<td>_</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">1</td>
+<td class="rownamen">1</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Allotted, called up and paid</td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td>&#163;    </td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Ordinary</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="AllOrdinarySharesduring" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NominalValueAllottedShareCapital" unitRef="GBP">1</ix:nonFraction></td>
+<td class="rownamen"><ix:nonFraction contextRef="AllOrdinarySharesduring2" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:NominalValueAllottedShareCapital" unitRef="GBP">1</ix:nonFraction></td>
+</tr>
+<tr style="height:3px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>_</td>
+<td>_</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname">Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen">1</td>
+<td class="rownamen">1</td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">14. Reserves/Retained profit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Retained profit reconciliation</td>
+<td></td>
+<td></td>
+<td></td>
+<td>&#163;    </td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Reserves at 1 February 2025</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="RetainedEarningsAccumulatedLossesprevious" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">374,409</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="3">Profit/(Loss) for year</td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:ProfitLossOnOrdinaryActivitiesAfterTax" unitRef="GBP">370,427</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="2">Dividends paid</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="during" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:DividendsPaidOnShares" unitRef="GBP">30,550</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:3px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>______</td>
+<td></td>
+</tr>
+<tr style="height:11px">
+<td class="rowname" colspan="5">Retained Profit/(Loss) at 31 January 2026</td>
+<td></td>
+<td class="rownamen"><ix:nonFraction contextRef="RetainedEarningsAccumulatedLossescurrent" decimals="0" format="ixt:numcommadot" name="uk-gaap-pt:Equity" unitRef="GBP">714,286</ix:nonFraction></td>
+<td></td>
+</tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px"><td>&#160;</td></tr>
+<tr style="height:11px">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="rowname">Page 13</td>
+</tr>
+</table>
+</body>
+</html>
+

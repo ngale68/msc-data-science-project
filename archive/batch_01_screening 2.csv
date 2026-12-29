@@ -1,0 +1,21 @@
+filename,company_number,reporting_period_identifiable,sufficient_financial_content,eligible,exclusion_reason,notes
+Prod223_4305_00499145_20251231.html,00499145,y,y,y,,Full financial statements with balance sheet and evidence for multiple target metrics.
+Prod223_4305_04669370_20260331.html,04669370,y,n,n,Insufficient financial content,Minimal accounts containing only a balance sheet; only £3 net assets and no evidence for the other target metrics.
+Prod223_4305_05224316_20250930.html,05224316,y,y,y,,"Full balance-sheet content with fixed assets, current assets, creditors and net liabilities; suitable for assessing extraction of available target metrics."
+Prod223_4305_05379091_20260331.html,05379091,y,y,y,,"Substantial balance-sheet content with fixed assets, current assets, creditors and net assets; comparative values are also present."
+Prod223_4305_07569691_20251231.html,07569691,y,y,y,,"Full financial statements with a statement of financial position, revenue/turnover evidence, net assets and comparative-year values."
+Prod223_4305_07834454_20260831.html,07834454,y,y,y,,"Full balance sheet and notes to the financial statements; turnover/revenue, total assets and net assets are identifiable, with comparative values."
+Prod223_4305_08572015_20251231.html,08572015,y,n,n,Insufficient structured financial content for the table-based extraction stream,"Balance sheet is present in extracted text, but the filing contains no HTML table elements and the profit and loss account is omitted."
+Prod223_4305_09488707_20260430.html,09488707,y,y,y,,13-month reporting period; PBT not detected by terminology screen
+Prod223_4305_11673398_20251130.html,11673398,y,y,y,,Very small/sparse filing; only balance-sheet information detected; turnover/PBT not detected
+Prod223_4305_12489532_20260827.html,12489532,y,y,y,,Short-period / comparative balance-sheet filing; turnover and PBT not detected
+Prod223_4305_14481528_20260228.html,14481528,y,y,y,,Standard annual balance-sheet presentation; turnover/PBT terminology not detected
+Prod223_4305_14702573_20250331.html,14702573,y,y,y,,Small-company balance-sheet-focused filing; turnover/PBT terminology not detected
+Prod223_4305_15542888_20260331.html,15542888,y,y,y,,Turnover terminology detected; balance-sheet-focused; comparative date differs from current year-end
+Prod223_4305_15755110_20260630.html,15755110,y,y,y,,Turnover terminology appears multiple times; no total-assets/PBT terminology detected
+Prod223_4305_16072271_20251130.html,16072271,y,n,n,Dormant company/accounts; insufficient operating financial information for target metric extraction.,Dormant Accounts; balance sheet contains only minimal capital/net-assets information; no meaningful turnover or profit information.
+Prod223_4305_16125195_20251231.html,16125195,y,y,y,,Micro-entity accounts; negative net assets; very small balance sheet; turnover/PBT terminology not detected
+Prod223_4305_16133576_20251231.html,16133576,y,y,y,,Investment company; 13 Dec 2024–31 Dec 2025 period; turnover terminology detected in accounting policy; substantial balance-sheet information; net liabilities
+Prod223_4305_16167321_20260131.html,16167321,y,n,n,Dormant company/accounts; insufficient operating financial information for target metric extraction.,Dormant Accounts; minimal balance sheet containing share capital and net assets only.
+Prod223_4305_SC160135_20251231.html,SC160135,y,y,y,,Substantial property-company accounts; turnover terminology detected; net assets and total assets terminology detected; 2024 comparative figures present
+Prod223_4305_SC782305_20250930.html,SC782305,y,y,y,,Micro-entity accounts; negative net assets; comparative 2024 figures; turnover/PBT terminology not detected

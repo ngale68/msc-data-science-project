@@ -74,10 +74,10 @@ cd msc-data-science-project
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install beautifulsoup4==4.15.0
+python -m pip install -r requirements.txt
 ```
 
-The results were produced with Python 3.14. Beautiful Soup is the only extra package these steps need. `requirements.txt` lists the full working environment, including Jupyter, and is optional.
+The results were produced with Python 3.14. Beautiful Soup is the only extra package these steps need. See `archive/README.md` for dependencies used only by archived work.
 
 ### Step 3. Run the tests
 
@@ -153,7 +153,7 @@ Steps 5 and 6 write to `results/evaluation/development/` and `results/evaluation
 | `raw/` | All candidates found in each filing |
 | `run_manifest.json` | Record of the run |
 
-The `scores_before_*` folders keep the scores from before the gold labels were corrected.
+Scores from before the gold labels were corrected, including one test filing corrected after the final run, are in `archive/results/evaluation/`.
 
 ## Project structure
 
